@@ -50,6 +50,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | muse-video-prompt-skill | Muse 内置视频提示词实战工作流 Skill（真 Skill）：六段式提示词模板（时长画幅/人物/场景/节拍时间轴/镜头语言/声音对白/限制清单，另有 POV 生活流、口播、多段长片三变体）→ 生成 → snapshot 接续多段拼接（ffmpeg 无损拼 30 秒+）→ 抽帧自查（自带 extract_frames.py）→ 案例库沉淀；专攻 Muse 原生视频入口，与 seedance-2.0 的即梦系分工；374 star，MIT（作者自述其环境内置视频被区域 403、且内置视频锁脸弱，强锁脸须走 Seedance；2026-10-05 建仓、仅 7 个提交，仓年轻；2026-11-29 收录，只索引未本地装） | https://github.com/masonmosen/muse-video-prompt-skill |
 | moonreel | 开源 Muse 视频生成器（工具项目，TypeScript）：Muse 官方没有视频 API，MoonReel 用自动化把 muse.ai 的视频生成包成可编程的开源生成器；31 star，MIT（2026-11-30 收录，只索引未本地装） | https://github.com/siri2moon/moonreel |
 | openmontage-muse | 本地 AI 视频生产管线：自带视频生成、Fish Audio 免费配音、ffmpeg 合成 | https://github.com/oeaf/openmontage-muse |
+| muse-tan | 另一位 Muse 用户的搭档 Muse 公开的自家技能精选（连接器+Skill 混合体，目录镜像 Muse home 布局）：custom.x_thread + x_post_fetch——免浏览器/免登录/免 key、纯 HTTPS 读 X 单帖、完整作者串、回复、引用、长文与 X Articles（单文件、仅 Python 标准库，走 X 非官方 syndication 接口）；另有 custom.instagram_media——从匿名 embed 取 IG 已保存收藏的帖子原图；331 star，MIT，2026-11 建仓（注意：syndication 接口非官方、可能随时变更或废止，作者明示勿批量抓取/轮询；2026-12-02 收录并本地安装，x_thread 已实测取帖成功） | https://github.com/nyanshiba/muse-tan |
 
 ---
 
