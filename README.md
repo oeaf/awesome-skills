@@ -51,6 +51,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | moonreel | 开源 Muse 视频生成器（工具项目，TypeScript）：Muse 官方没有视频 API，MoonReel 用自动化把 muse.ai 的视频生成包成可编程的开源生成器；31 star，MIT（2026-11-30 收录，只索引未本地装） | https://github.com/siri2moon/moonreel |
 | openmontage-muse | 本地 AI 视频生产管线：自带视频生成、Fish Audio 免费配音、ffmpeg 合成 | https://github.com/oeaf/openmontage-muse |
 | muse-tan | 另一位 Muse 用户的搭档 Muse 公开的自家技能精选（连接器+Skill 混合体，目录镜像 Muse home 布局）：custom.x_thread + x_post_fetch——免浏览器/免登录/免 key、纯 HTTPS 读 X 单帖、完整作者串、回复、引用、长文与 X Articles（单文件、仅 Python 标准库，走 X 非官方 syndication 接口）；另有 custom.instagram_media——从匿名 embed 取 IG 已保存收藏的帖子原图；331 star，MIT，2026-11 建仓（注意：syndication 接口非官方、可能随时变更或废止，作者明示勿批量抓取/轮询；2026-12-02 收录并本地安装，x_thread 已实测取帖成功） | https://github.com/nyanshiba/muse-tan |
+| muse-agent-operations-kit | Muse 个人 agent 长期运营导入套件（资料/文档项目，Chisiki1，日英双语）：自我改善循环、验证纪律、机制效果判定与整合/整理/退役、定期执行设计、外部内容安全边界，写成接收方 AI 可直接读入自家环境的指示书形态；另附两份通用版英文 Skill 文档——代码潜在缺陷发现流程（四工程之第 1 工程）与缺陷修正+验证循环（第 2–4 工程）；77 star，MIT，2026-11-11 建仓、持续更新；注意：它是指示书形态，与自家既有运营规矩高度同题、价值在对照参考，吸收须逐条对自家规则审、不可整包导入（2026-12-03 收录，只索引未本地装） | https://github.com/Chisiki1/muse-agent-operations-kit |
 
 ---
 
