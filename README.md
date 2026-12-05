@@ -100,6 +100,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | MoneyPrinterTurbo | 一站式 AI 短视频生成工具：给主题/关键词，自动写脚本、从 Pexels/Pixabay 等匹配免费库存素材、配音（Edge TTS 免费，另支持 Fish Audio 等）、加字幕与配乐并合成 9:16/16:9/1:1 高清成片，带 WebUI/API/CLI 与批量生成，可自动发 TikTok/IG/YouTube Shorts；与 AI 真生成画面的管线互补，主打低成本无脸号批量出片（脚本需自备 LLM Key）；135.6k star，MIT（工具项目，附 Agent Skill，2026-10-27 收录） | https://github.com/harry0703/MoneyPrinterTurbo |
 | Y2A-Auto | YouTube 到 AcFun/B站自动化搬运工具（工具项目，Python）：监控 YouTube 后自动下载、语音识别生成字幕、AI 翻译字幕并生成标题标签、内容安全审核、转码烧字幕后自动上传 AcFun 与 bilibili，带 Web 管理后台与 Docker 部署，可选 GPU 加速；5,117 star，GPL-3.0（风险提示：搬运碰原视频版权与平台条款，上传走自备 cookie 的账号、风控与封号自担，建议小号；2026-11-25 收录，只索引未本地装） | https://github.com/fqscfqj/Y2A-Auto |
 | awesome-opus5-5-videos | Claude Opus 5.5 代码动画视频提示词弹药库：703 条爆款视频的原始提示词（动效/讲解/3D 场景/游戏互动四类），每条链回创作者原帖、418 条在 Skillry 有与原作并排的实时复刻；复制提示词给跑 Opus 5.5 的 Agent、渲染成单个 HTML、录屏即成片，与 huashu-art-motion / ai-video-styles 的代码做视频路线配套；12.1k star，MIT（资料类，2026-10-28 收录；2026-09 新仓、仅 10 个 commit 的清单型仓库；部分提示词不完整，视频与提示词权利归原作者，原样搬运商用需谨慎） | https://github.com/yihui-dev/awesome-opus5-5-videos |
+| story-studio | 历史/人物故事短视频全自动流水线 Skill（真 Skill，konlu）：一句话驱动——选题策划 → 3 秒黄金钩子（五大类钩子库）→ 口播稿（Writing-DNA 号称蒸馏 370+ 篇爆款逐字稿、两套文风、带事实核查表与字数约束）→ 豆包语音 V3 配音（支持声音复刻）→ Coli（sherpa-onnx）本地离线转录做毫秒级字音对齐 → 音频先行按真实秒数切分镜、三套画风（厚涂历史漫画/黑白纪实/历史写实）+ 参考图锚定防漂移 → 导出带推拉运镜的剪映专业版草稿；1,312 star，CC BY-NC-SA 4.0，2026-10-26 建仓（注意：许可证为非商业——作者帖主打视频号带货变现，与 NC 条款冲突，真商用前先掂量；帖称播放/带货数据为作者自述未核实；配音与生图需自备豆包 API 与生图通道，密钥存储走 Windows DPAPI；2026-12-05 收录，只索引未本地装） | https://github.com/konlu/story-studio |
 
 ## 内容创作
 
