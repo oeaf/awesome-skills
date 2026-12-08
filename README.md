@@ -164,6 +164,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | deva | 对话式桌面 AI Agent 客户端（工具项目，Electron）：把 Agent 能力装进聊天界面，多服务商接入，自带浏览器与终端等工具和 persona 角色系统（角色提示词追加到系统提示词层，一个对话绑定一个角色、首发后不可改，自定义角色存本地 .md）；内置全能助手 Deva 与破甲角色「小码酱」（约 29KB 的安全研究与逆向向提示词快照，README 称源自 dsh-purge 且仅对国产模型生效，2026-10-25 源码核查实为硬编码、无模型白名单）；870 star，MIT（破甲角色属越狱向提示词，本条目仅作索引记录；桌面应用，本机 VM 无图形会话，真要用装 Mac；2026-11-08 收录，只索引未本地装） | https://github.com/sqfcyily/deva |
 | misterdownloadmanager | 开源下载管理器（工具项目，纯 Rust clean-room 从零写，IDM 免费平替）：多线程加速下载与断点续传、浏览器扩展自动接管（Chrome/Firefox）、Torrent 全支持（磁力/.torrent/做种）、视频/播放列表/m3u8 下载与 Real-Debrid、86 种语言、无广告无注册，Win/Linux 正式版；10,530 star，GPL-3.0（注意：2026-10-29 才建仓、仓龄极短且星数暴涨，最新 v0.5.2；作者自测「比 IDM 快 5 倍/1GB 1 秒」为其本地口径、未独立核实；Windows 安装包未代码签名、首启弹 SmartScreen，macOS 版为 experimental 且作者未真机试过；本机 VM 无图形会话，真要用下 Release 装 Windows/Mac；2026-11-16 收录，只索引未本地装） | https://github.com/anefzaoui/misterdownloadmanager |
 | yt-dlp | 事实标准的命令行音视频下载器（工具项目，youtube-dl 正统续作）：支持 1,700+ 站点提取器（YouTube、B站、抖音、TikTok、X、IG 等），可选画质/抽音频/拉字幕/整列表批量下载，与 ffmpeg 搭配转码合并；213,193 star，Unlicense（公共领域），Python，2020-10 建仓、每日级更新（下载受版权保护内容须遵守各平台规则与当地法律；2026-12-06 收录，本地已装官方独立版 2026.12.06 于 ~/workspace/tools/yt-dlp/） | https://github.com/yt-dlp/yt-dlp |
+| zk | 纯文本笔记（Zettelkasten 卡片盒）命令行工具（工具项目，2,912 星，Go，GPL-3.0）：笔记就是自有目录里的 Markdown 文件，zk 管建笔记（模板/自动命名）、笔记间链接、标签与全文检索（SQLite 索引），自带 LSP 可接任何编辑器；数据不绑 App、纯文本可被脚本与 Agent 直接读写（2026-12-08 收录，已本地装 v0.15.7 试用：~/workspace/tools/zk/，init/建笔记/列表冒烟通过） | https://github.com/zk-org/zk |
 
 ## 开发与工程
 
