@@ -165,6 +165,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | misterdownloadmanager | 开源下载管理器（工具项目，纯 Rust clean-room 从零写，IDM 免费平替）：多线程加速下载与断点续传、浏览器扩展自动接管（Chrome/Firefox）、Torrent 全支持（磁力/.torrent/做种）、视频/播放列表/m3u8 下载与 Real-Debrid、86 种语言、无广告无注册，Win/Linux 正式版；10,530 star，GPL-3.0（注意：2026-10-29 才建仓、仓龄极短且星数暴涨，最新 v0.5.2；作者自测「比 IDM 快 5 倍/1GB 1 秒」为其本地口径、未独立核实；Windows 安装包未代码签名、首启弹 SmartScreen，macOS 版为 experimental 且作者未真机试过；本机 VM 无图形会话，真要用下 Release 装 Windows/Mac；2026-11-16 收录，只索引未本地装） | https://github.com/anefzaoui/misterdownloadmanager |
 | yt-dlp | 事实标准的命令行音视频下载器（工具项目，youtube-dl 正统续作）：支持 1,700+ 站点提取器（YouTube、B站、抖音、TikTok、X、IG 等），可选画质/抽音频/拉字幕/整列表批量下载，与 ffmpeg 搭配转码合并；213,193 star，Unlicense（公共领域），Python，2020-10 建仓、每日级更新（下载受版权保护内容须遵守各平台规则与当地法律；2026-12-06 收录，本地已装官方独立版 2026.12.06 于 ~/workspace/tools/yt-dlp/） | https://github.com/yt-dlp/yt-dlp |
 | zk | 纯文本笔记（Zettelkasten 卡片盒）命令行工具（工具项目，2,912 星，Go，GPL-3.0）：笔记就是自有目录里的 Markdown 文件，zk 管建笔记（模板/自动命名）、笔记间链接、标签与全文检索（SQLite 索引），自带 LSP 可接任何编辑器；数据不绑 App、纯文本可被脚本与 Agent 直接读写（2026-12-08 收录，已本地装 v0.15.7 试用：~/workspace/tools/zk/，init/建笔记/列表冒烟通过） | https://github.com/zk-org/zk |
+| FishAgent | 自托管的闲鱼卖家运营平台（工具项目，278 星，TypeScript，AGPL-3.0）：以 Agent 为核心，把对话、商品、订单接进同一套工作流——AI 客服自动回复（按需查买家对话、商品知识库与订单再生成回复）、商品管理与订单同步、付款后自动发货（文本/卡密交付）、多用户协作；账号自动化在闲鱼平台规则上属灰区，真要用须拿小号试、别绑主号（2026-12-09 收录，只索引未本地装） | https://github.com/chemmhi/FishAgent |
 
 ## 开发与工程
 
