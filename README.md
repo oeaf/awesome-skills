@@ -113,6 +113,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | mcp-for-blender | 社区版 Blender MCP 插件（工具项目，原名 blender-mcp，2026 年已改名）：MCP 双向通道把任意 LLM 与 Blender 焊在一起——打字建模、调材质、布灯光、摆机位，打通 PolyHaven 免费素材库自动搜索导入，并能截取视口画面喂回 AI 自审自改；37,466 star，GPL-3.0（许可证已对原仓 LICENSE 原文核实），Python，2025-03 建仓、持续更新（与 Blender 官方基金会无关、非官方出品；外站多仍链老名 blender-mcp，老地址自动跳转；2026-12-06 收录，只索引未本地装） | https://github.com/ahujasid/mcp-for-blender |
 | Vidu-S3 | 生数科技的实时流式视频模型（模型项目，751 星，权重在 HF GensPI/Vidu-S3，Vidu S3 社区许可、非 OSI 开源）：两条产品线——Avatar（单张肖像实时驱动，口型+身体动作，可对话、可按指令做动作）和 Editing（对直播画面或录制视频实时改造，文字/参考图驱动换外观、道具与环境），1080p 实时流；Pro 骨干 MoE 总参 132.8B（激活 23.6B）、Mini 19.2B，另有任务 refiner；本地门槛极高（Studio 需 8 张 ≥32GB 显存英伟达卡、离线 CLI 需 4 卡，权重占盘 70–150GB），Mac 与现有机器跑不了，现实路径是官方托管 API（2026-12-08 收录，只索引未本地装） | https://github.com/shengshu-ai/Vidu-S3 |
 | nano-live2d-studio | 用 Nano Banana 3 从零做 Live2D 虚拟形象的开源工作台（工具项目，0 星，MIT，2026-12-09 刚建仓）：立绘 → Nano Banana 3 原生透明底 + 自动分层拆解 + 遮挡补全拆出三十多层部件 → 自动绑定 → 浏览器本地面部捕捉、透明桌宠或塞进 OBS 直播；内置示例角色免 Key 直接玩，拆自己的新角色需自备 Google AI Studio API Key；方法来自 @Re7_AI 的实操长文（人设 = 一个大轮廓 + 两个记忆点），仓本身刚出生一天、未经验证（2026-12-10 收录，只索引未本地装） | https://github.com/Return7-T/nano-live2d-studio |
+| walzer | 用几行 JavaScript 写歌的 AI-first 音频引擎（工具项目，667 星，MIT，2026-12-07 刚建仓）：「音频界的 three.js」——音符写成短记谱字符串、乐器与效果（混响/侧链/滤波）用方法链调，浏览器实时编辑器边写边听，成品是小文本文件，由约 350KB 的 Rust/WASM 引擎在 App/游戏里实时渲染（采样乐器，非 MIDI 合成），支持情绪分层 intensity 与 CLI 渲 WAV；语言专为 agent 设计（报错带行号、编译 JSON 乐谱可自查），适合让 AI 写视频/游戏配乐循环；无人声，作者声明早期阶段、记谱语法可能变（2026-12-10 收录，只索引未本地装） | https://github.com/DominikScholz/walzer |
 
 ## 内容创作
 
