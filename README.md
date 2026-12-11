@@ -242,6 +242,8 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | antigravity-hub | Google Antigravity 多账号额度管家（工具项目，20 星，Python，MIT）：实时显示 Gemini/Claude 的 5H 与周额度及倒计时，账号撞额度墙或吃 429 时在系统钥匙串里直接切换备用账号（号称零代理、不拦截流量、免重新登录），另有局域网同步避免多机抢同一号；本质是经手轮换账号凭证，真要用必须先审代码、只配小号，多号轮换绕额度属平台规则灰区（2026-12-09 收录，只索引未本地装） | https://github.com/cakeai88/antigravity-hub |
 | nodriver | 反检测浏览器自动化库（工具项目，5,036 星，Python，AGPL-3.0）：undetected-chromedriver 的官方继任者，彻底不用 WebDriver/Selenium，直连 CDP 驱动 Chrome/Chromium，全异步；每次运行全新档案、退出自动清理，支持 Cookie 存取免重复登录，主打绕过反爬/WAF 识别（对 Cloudflare 等有优化）；适合自有脚本/服务器端的自动化与抓取，Muse 云浏览器场景用不上；AGPL 强 copyleft，对外产品慎用（2026-12-10 收录，只索引未本地装） | https://github.com/ultrafunkamsterdam/nodriver |
 | Qwen4-35B-A3B-LookAtMyQuant-14.7GB | Qwen4-35B-A3B 原版（非无审查）的极致压缩量化（模型项目，9,469 下载，HF 自定义格式）：作者自研 LookAtMyQuant 量化编译器把 69GB 权重压到内存占 14.7GB（n-gram 表 7.07GB 留磁盘按需读、磁盘全套 21.69GB），作者自测精度接近 BF16（263 题 88.59% vs 原版 87.07%，未第三方复核）；须用自家 lamq 运行时（pip 装，支持 Apple Silicon MLX / CUDA），非 GGUF 生态；本档目标 24GB Mac，16GB 装不下——同系列 11.4GB 档才是 16GB Mac mini 第一个账面可跑的版本（自测 85.17%）（2026-12-10 收录，只索引未本地装） | https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.7GB |
+| open-capture | 给编程 Agent 的录屏剪辑插件（工具项目，MIT，v0.1.0；awesome-llm-apps 仓内插件，母仓 14.7 万星）：支持 Antigravity/Claude Code/Codex/Cursor 及任意 MCP 客户端，Agent 录桌面/浏览器操作后自动剪成演示视频或 Before/After 对比——平滑缩放、合成光标、键盘徽章、快进、字幕、两遍隐私打码；零 npm 依赖（Node ≥22 + ffmpeg），导出 mp4/webm/gif。本职是 PR 演示，也可作工具展示/操作教程的内容生产。只索引未本地装。 | https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/plugins/open-capture |
+| mitmproxy | 交互式 TLS 中间人抓包代理（工具项目，47,481 星）：看 HTTPS 明文流量、改请求重放、Python 脚本拦截处理，渗透测试与开发调试经典工具；逆向分析 App/网站请求、调试自家桥与节点流量时与 rea/reverse-skill 成套。需往设备装 CA 证书才能解 TLS，只对自有设备与授权目标用。只索引未本地装。 | https://github.com/mitmproxy/mitmproxy |
 
 ## 数据与分析
 
