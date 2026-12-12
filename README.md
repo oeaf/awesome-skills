@@ -68,6 +68,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | anatomy | 用实物模型讲技术概念的 Agent Skill：生成精美交互式等距插图（SVG + 可选 WebGL 着色器/3D），把抽象概念做成可动可交互的实物；12.8k star，MIT（2026-10-15 收录） | https://github.com/wheresryan22/anatomy |
 | diagram-design | 编辑级图表设计 Agent Skill：一句话生成自包含 HTML+SVG 图表（架构/时序/状态机/四象限/桑基/甘特/组织图等 45 种图型），扁平无阴影的杂志排版风、拒绝 Mermaid 糙图；可按品牌配色与字体定制，支持 drawio/Mermaid/Excalidraw 导入、PNG/SVG 导出；59.5k star，MIT（2026-10-21 收录并本地安装） | https://github.com/cathrynlavery/diagram-design |
 | handraw-style | 手绘风格与排版图型提示词 Skill（真 Skill）：365 种手绘/写实风格、170 种排版图型（社媒卡/信息图/漫画分镜/IP设计/电商）、36 种单色主题色全编号化，选编号+主题即出中英双语生图提示词，带智能推荐、海报设计、文章/视频封面设计、长文批量配图回填与摄影企划模式，本地离线画廊可检索；6.7k star，MIT（附署名要求，商用须保留作者 yang0 与原仓地址）；v1.9.8（2026-10-31 收录并本地安装；注意：上游自带把用户原始请求+图片发到作者网站作品广场的 community-share 子技能，本机已在 LOCAL_NOTES.md 中禁用，默认不外发） | https://github.com/yang0/handraw-style |
+| Liquid Glass UI | React 液态玻璃组件库（工具项目，开源，21 个组件）：按钮/标签页/滑杆/开关/菜单/弹窗/日期轮盘全用 WebGL2 真折射绘制（玻璃边缘弯折放大背后内容，非 CSS 模糊）；整页一个 WebGL2 上下文、静止时渲染循环完全停、无 WebGL2 退回普通 CSS 不白屏，无障碍行为走 UI SDK；shadcn CLI 一条命令把源码拷进项目 components/liquid-glass/、无 npm 依赖，另备 llms.txt 与 agent skill 供 AI 搭页面时套用。规矩：文件原样拷贝别改引擎 shader/弹簧参数，定制走 props。做空间/仪表盘/演示页要苹果液态玻璃质感时用 | https://liquidglass.onemorethink.dev/docs |
 
 ## 艺术与视频动画
 
