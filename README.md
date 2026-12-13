@@ -57,6 +57,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | MuseConnect | 把 muse.ai 桥接到 6 大 IM 的自托管网关（工具项目，35 星，Python，MIT，2026-12-08 建仓）：单 Docker 容器，凭 hatch_sess Cookie + Noise-XX 协议直连 Muse 网关（免浏览器，协议层基于 nikships/muse-cli），一口气接 QQ OneBot v11、官方 QQ Bot、Telegram、飞书/Lark（长连接免公网域名）、钉钉、Discord；带 Web 控制台（设置热生效、SQLite 持久化、平台动态启停）、主动推送订阅（/push here）、IM 内斜杠命令管会话、ACP v1 IDE 接入与 PROXY_ONLY 强制代理；非官方协议客户端且经手会话 Cookie，只宜个人自托管、先拿小号试（2026-12-09 收录，只索引未本地装） | https://github.com/znc15/MuseConnect |
 | qq-muse-relay | QQ 官方机器人 ↔ Muse 中继（工具项目，6 星，2026-12 建仓）：常驻服务器跑前端（纯 Python 标准库、零第三方依赖，QQ 官方 API v2 网关收发+落盘队列），Muse 侧 hook 长轮询唤醒、SSH 拉消息推回复；**不逆向 Muse 协议、不持有登录 Cookie**，主号可用（区别于 MuseConnect 的协议直连路线）；作者实测往返 3–8 秒，去重/防重发/被动回复窗口/看门狗齐全，117 个离线测试。前端需固定出口 IP（QQ 白名单）。只索引未本地装。 | https://github.com/AesonDotNet/qq-muse-relay |
 | muse-long-video | Muse 长视频 Skill（真 Skill，AJbeckliy）：故事拆多段逐段生成，核心是本地审片台逐帧选接点、中间帧设结束帧续拍（前段同步裁到接点防动作重复），按段审核重跑、连播看接缝、去配乐保对白与对白重配；单段 2–10 秒拼长片，交付 MP4+提示词+剪辑表；生成端走星幕画布账号或自带视频 API（作者推荐 ZZApi、注意引流），安装 Windows 导向（.cmd+内置 Python，首次联网下约 55MB 组件）；54 star，无 LICENSE，2026-11-16 建仓 9 提交（作者自述新 REST 协议未跑线上付费视频、全新电脑安装未完整实测；与 muse-video-prompt-skill 的模板拼接路线互补，差异化在审片台交互；2026-12-11 收录，只索引未本地装） | https://github.com/AJbeckliy/muse-long-video |
+| irodori-cpu | 日语 TTS 纯 CPU 高速运行时（工具项目，99 星，Apache-2.0，2026-12-12 新生仓）：Irodori-TTS v5-Small/MF 在无 GPU 机器上跑，专为 Muse VM 优化（作者实测约 1.9 倍实时出声），单二进制无 Python/CUDA、模型约 1.7GB 自动下载；几秒到几十秒参考音克隆音色朗读，也可文字描述造声线，自带 agent skill。注意：日语 TTS、中文内容用不上，价值在 CPU 克隆朗读路线本身；README 含给 agent 的安装指令、系统曾亮安全检查，只索引未装，试装须先审安装脚本 | https://github.com/nyosegawa/irodori-cpu |
 
 ---
 
