@@ -60,6 +60,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | irodori-cpu | 日语 TTS 纯 CPU 高速运行时（工具项目，99 星，Apache-2.0，2026-12-12 新生仓）：Irodori-TTS v5-Small/MF 在无 GPU 机器上跑，专为 Muse VM 优化（作者实测约 1.9 倍实时出声），单二进制无 Python/CUDA、模型约 1.7GB 自动下载；几秒到几十秒参考音克隆音色朗读，也可文字描述造声线，自带 agent skill。注意：日语 TTS、中文内容用不上，价值在 CPU 克隆朗读路线本身；README 含给 agent 的安装指令、系统曾亮安全检查，只索引未装，试装须先审安装脚本 | https://github.com/nyosegawa/irodori-cpu |
 | muse-remote-control-extension | Muse 浏览器扩展改修版（工具项目，28 星，许可证 NOASSERTION，日本作者）：基于官方扩展 2.1.12 改，面板关闭也保持连接自动重连，手机/另一台电脑可远程操控本机浏览器专用后台标签页，并自动点审批卡（全部站点与操作自动批准、只留购买支付卡）。风险作者自述：新路径绕过原版部分判定、无审批环节、页面埋指令引发的操作也拦不住，仓库含 Meta 原版文件；与 muse-guardian 自动审批同类风险，只索引未装，试装须先审代码且勿绑主账号 | https://github.com/niparato/muse-remote-control-extension |
 | openai-skills-12选（wuyi_ai） | OpenAI 官方技能库 12 个 Skill 给 Muse 用的精选清单（帖子合集）：imagegen/game-studio/hatch-pet/playwright/jupyter-notebook/screenshot/define-goal/openai-docs/skill-creator/chatgpt-apps/security-threat-model/security-best-practices。其中 imagegen/playwright/screenshot/define-goal/skill-creator 与 Muse 原生能力重叠；增量在 hatch-pet（动态电子宠物精灵图）、game-studio（游戏全流程）、security 两件套（威胁建模+代码安全检查）、jupyter 数据分析。注意：OpenAI 原 Skills 仓已弃用、部分需付费 API、兼容性需实测；只索引未装，挑装前逐个审 | https://x.com/wuyi_ai/status/2131981943734722731 |
+| muse-device-control（归类仓） | Muse 接管手机/电脑工具归类库（自研归类仓）：11 个自部署工具对比表+选型建议——手机 3 款（muse-android-shell/muse-phone-control/muse-local-agent）、电脑 7 款（MuseLink 705 星首选、muse-computeruse、zendrhax-link 等）、彩蛋 nanoMuse（4,490 星自托管平替）。源自 @half_of_snow 汇总帖，星数许可证实查；这类工具权限极大，只索引未装，装前审代码、备用机试、付钱验证码留人工确认 | https://github.com/oeaf/muse-device-control |
 
 ---
 
