@@ -180,6 +180,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | yt-dlp | 事实标准的命令行音视频下载器（工具项目，youtube-dl 正统续作）：支持 1,700+ 站点提取器（YouTube、B站、抖音、TikTok、X、IG 等），可选画质/抽音频/拉字幕/整列表批量下载，与 ffmpeg 搭配转码合并；213,193 star，Unlicense（公共领域），Python，2020-10 建仓、每日级更新（下载受版权保护内容须遵守各平台规则与当地法律；2026-12-06 收录，本地已装官方独立版 2026.12.06 于 ~/workspace/tools/yt-dlp/） | https://github.com/yt-dlp/yt-dlp |
 | zk | 纯文本笔记（Zettelkasten 卡片盒）命令行工具（工具项目，2,912 星，Go，GPL-3.0）：笔记就是自有目录里的 Markdown 文件，zk 管建笔记（模板/自动命名）、笔记间链接、标签与全文检索（SQLite 索引），自带 LSP 可接任何编辑器；数据不绑 App、纯文本可被脚本与 Agent 直接读写（2026-12-08 收录，已本地装 v0.15.7 试用：~/workspace/tools/zk/，init/建笔记/列表冒烟通过） | https://github.com/zk-org/zk |
 | FishAgent | 自托管的闲鱼卖家运营平台（工具项目，278 星，TypeScript，AGPL-3.0）：以 Agent 为核心，把对话、商品、订单接进同一套工作流——AI 客服自动回复（按需查买家对话、商品知识库与订单再生成回复）、商品管理与订单同步、付款后自动发货（文本/卡密交付）、多用户协作；账号自动化在闲鱼平台规则上属灰区，真要用须拿小号试、别绑主号（2026-12-09 收录，只索引未本地装） | https://github.com/chemmhi/FishAgent |
+| xiaozhi-assent（小星） | 旧安卓手机改儿童 AI 语音机器人（Gitee 项目，0 星 3 Fork、无开源许可证）：基于 eiriksgata/xiaozhi-client-flutter 改造，作者在 2016 年红米 4（Android 6）跑通——离线自定义唤醒词、免提连续对话可插话打断、机器人表情脸、时钟天气、在线点歌、长期记忆、儿童全屏锁定；手机管唤醒与界面，任意 Linux 服务器 Docker 跑 xiaozhi-esp32-server 做 ASR/LLM/TTS，LLM 走 OpenAI 兼容接口（实测 qwen3.6-flash 每月几块钱）。注意：作者声明仅个人学习家庭使用、勿商用 | https://gitee.com/lanyacp/xiaozhi-assent |
 
 ## 开发与工程
 
