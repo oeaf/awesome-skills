@@ -63,6 +63,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | muse-device-control（归类仓） | Muse 接管手机/电脑工具归类库（自研归类仓）：11 个自部署工具对比表+选型建议——手机 3 款（muse-android-shell/muse-phone-control/muse-local-agent）、电脑 7 款（MuseLink 705 星首选、muse-computeruse、zendrhax-link 等）、彩蛋 nanoMuse（4,490 星自托管平替）。源自 @half_of_snow 汇总帖，星数许可证实查；这类工具权限极大，只索引未装，装前审代码、备用机试、付钱验证码留人工确认 | https://github.com/oeaf/muse-device-control |
 | muse-video-skills-6选（wfg8888） | Muse 视频创作 Skill 合集帖（6 个，其中 muse-video-prompt-skill 与 stickman-video-director 已单条收录）：② Muse-animated-short-film（sonlovinbot-team，AI 动画导演，角色/剧本/分镜/旁白/剪辑一条龙）③ muse-video-skill（LuoJiangYong，虚拟电影剧组 6 角色协作+38 影视案例，偏商业广告）⑤ muse-video-prompts（apimodels，205 条真实视频提示词带出处）⑥ sweety-handdraw-video（threerocks，手绘科普视频，帖称更适合配本地 Codex/Claude Code）。星数许可证收录时 GitHub API 限流未核；只索引未装 | https://x.com/wfg8888/status/2131889333355663384 |
 | museflow | Muse 可视化节点工作流扩展（工具项目，156 星，GPL-2.0，又名 26Flow）：节点画布连提示词/参考图/生图/生视频，生成走已登录 muse.ai 会话不用 API key；时间线剪辑+本地 FFmpeg 导 MP4，视频节点可拿上一片段尾帧作连续性参考（对位 video-replica 尾帧链）；剧本一键拆节点+时间线。注意：检测到 Muse 拒绝生成时会自动改写更安全提示词重试一次不等确认，内容可能被悄悄改；开发者模式手动加载。只索引未装 | https://github.com/bynne2602/museflow |
+| muse-auto-approve | Auto Approve for Muse：自动点 muse.ai 审批卡的 Chrome 扩展（工具项目，homieyangg，38 星，MIT，2026-09 建仓，Chrome 商店可装）：两种模式——「只批我信任的」（按站点/动作/聊天设白名单，陌生请求留给人确认，推荐）与「全部放行」；定时任务与后台会话的审批也能自动过，浏览器上传卡按目标站点单独授权，结账/购买卡永不自动批准；数据只在本地浏览器处理（注意：本质是替用户点「允许」、跳过人工确认，页面里埋的指令引发的同类操作也拦不住，与库里 muse-guardian、muse-remote-control-extension 的自动审批同类风险；须常开一个 muse.ai 标签页才生效；白名单别全放行，动钱与删除类确认留给自己；2026-12-15 评估，只索引未本地装） | https://github.com/homieyangg/muse-auto-approve |
 
 ---
 
