@@ -285,6 +285,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | my-project | Pi coding agent 粗活外包：API key 池轮换调用，把重复劳动甩给便宜模型 | https://github.com/oeaf/my-project |
 | openverse-sfx | 免费音效搜索：Openverse API 聚合 Freesound，英文关键词搜可商用音效，返回试听直链、时长和现成署名文案（2026-10-18 建库，接口已实测可用） | https://github.com/oeaf/openverse-sfx |
 | ai-video-styles | AI 视频风格选型手册：5 个 Claude 代码做视频工具归类（lemo-opuscar / huashu-art-motion / animate / xilo-opus-video / opus-video-skills），对比表+决策树+每家一页评估（2026-10-18 建库，4 家已逐一评估） | https://github.com/oeaf/ai-video-styles |
+| video-replica | 1:1 复刻爆款视频 Skill（自研，融合 @TWAISearch 锁人/四定妆/动作迁移/逐帧验收 + @LiEvancool 机器量硬数/10%网格/空词翻译 + 本地 ffmpeg/video-shots/video-scrub 工具链）：锁人→四张定妆照→实测拆解→动作迁移→干净背景→逐帧验收→清元数据，附人物锁定与拆解表模板。已本地装，仓库含 Agent 安装说明 | https://github.com/oeaf/video-replica-skill |
 
 ---
 
