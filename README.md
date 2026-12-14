@@ -131,6 +131,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | remove-ai-watermarks | AI 水印与溯源元数据清理（工具项目，6,738 星，Python，Apache-2.0，179 个 Release）：图片/视频/音频/文本四类——可见水印（Gemini 星标、Sora/Veo/Seedance/豆包/可灵等视频 AI 标识）、不可见像素水印（SynthID 等，扩散重生成需 CUDA）、音频水印、C2PA/EXIF/XMP/IPTC 元数据一并剥离，含国内 TC260 AIGC 标签识别；Python 库 + CLI + Agent Skill（npx skills add）+ MCP server + ComfyUI 节点，uv tool install 分档装（visible/metadata 无需 GPU）。与 video-scrub 互补：那个清隐私元数据，这个清 AI 溯源标记。注意：作者声明仅限自有内容合法使用，部分法域（含中国）限制移除 AI 标识，发布前自行确认合规；已 Fork 到 oeaf/remove-ai-watermarks | https://github.com/wiltodelta/remove-ai-watermarks |
 | ACE-Step | 开源音乐生成基础模型本体（模型项目，5,212 星，Apache-2.0，阶跃星辰）：歌词+风格描述直接出整首歌（最长约 4 分钟），19 种语言含中文，支持改词/局部重绘/变奏与 Lyric2Vocal、Text2Samples 等 LoRA 玩法，显存优化后 8GB 可跑、Mac M2 Max 约 2.3 倍实时，有 ComfyUI 节点与 Colab 笔记本，README 称 v1.5 已发布。与库内 ace-step-song-skill 互为本体/本地工作流；AI 音乐本地生成的主力候选 | https://github.com/ACE-Music/ACE-Step |
 | ACE-Music-V1-Flash | ACE 团队本地版音乐生成模型（模型项目，1,517 星，建仓 2 天涨势猛，权重社区许可证、代码 Apache-2.0）：一条提示词出最长 10 分钟 48kHz 立体声整首歌，30 种语言，流式生成边写边听，自带桌面 App/网页/CLI/HTTP API/agent skill；WildSongBench 开源模型综合与质量分最高，帖称 Artificial Analysis 全球第一。8GB 显卡可跑，Mac 有 MLX 4bit 档（语言模型 1.1GB+DiT 5.9GB+草稿 3.1GB+解码器 0.8GB），16GB Mac mini 账面可跑。注意：权重非 Apache、商用卖歌须看社区许可证条款；与库内 ACE-Step 本体并列，本地 AI 音乐更强候选 | https://github.com/ACE-Music/ACE-Music-V1-Flash |
+| autochart | 本地 AI 谱面生成器（工具项目，69 星，AGPL-3.0）：任意歌曲自动写吉他/贝斯/Pro Drums/人声谱面，导出 Clone Hero/YARG 可玩谱面；模型全本地 ONNX（首启下约 708MB）、不上云、Mac Apple Silicon 有 dmg；可补齐已有谱面缺的声部/难度。注意模型权重非商业许可，生成谱面归用户。只索引未装 | https://github.com/dvar0/autochart |
 
 ## 内容创作
 
