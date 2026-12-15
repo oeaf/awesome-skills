@@ -276,6 +276,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | camoucat | 反检测浏览器（工具项目，14,433 星，MPL-2.0，原名 Camoufox）：Firefox 构建，指纹伪装在 C++ 层、每次启动生成自洽设备身份，Playwright 驱动且自动化层页面不可见，专为抓取与 AI Agent；与已装 curl_cffi（TLS 指纹层）互补。**已本地装**（~/workspace/tools/camoucat/venv），抓 JS 挑战重的公开页优先考虑 | https://github.com/daijro/camoucat |
 | Lightpanda | 为 AI Agent 与抓取从零写的无头浏览器引擎（工具项目，Zig，非 Chromium/WebKit 套壳）：官方基准 100 页峰值内存 123MB vs 无头 Chrome 2GB（约 1/16）、耗时 5s vs 46s（约 9 倍）；CDP/WebDriver BiDi 兼容 Playwright/Puppeteer，fetch 可直接 dump HTML/Markdown/PNG/PDF/结构化数据，自带原生 MCP、agent 模式与官方 agent-skill，支持代理、Cookie、网络拦截、广告拦截；43,224 star，AGPL-3.0，2023-02 建仓、13,269 commits（注意：布局引擎仍在完善、Web 平台兼容性不及 Chromium，复杂站点可能翻车；不主打指纹伪装、反检测弱于 camoucat，登录墙仍走云浏览器住宅出口；默认开启使用遥测，须设 LIGHTPANDA_DISABLE_TELEMETRY=true 关闭；Linux 二进制需 glibc；与 curl_cffi（TLS 指纹）、camoucat（浏览器指纹）互补，定位批量公开页高速抓取；2026-12-15 收录并本地装 nightly 1.1.0 于 ~/workspace/tools/lightpanda/，实测 fetch --dump markdown：example.com 1.41s、Hacker News 2.65s/17KB、GitHub 仓库页 5.04s/36KB，峰值内存约 28MB，遥测已用环境变量关闭） | https://github.com/lightpanda-io/browser |
 | gemini-web-bot | Gemini 网页版额度桥接 MCP+CLI（工具项目，21 星，MIT）：CDP 驱动隔离 Chrome 把已登录 Gemini 网页版接进 Antigravity/Claude Code/Cursor 当外置大脑，不碰 Cookie，Node 22+ 零依赖；网页订阅转 API 灰区、本地开 CDP 端口有安全面，拿小号试。与 agx/gemini-app2api/GemBridge 同类。只索引未装 | https://github.com/M0tasy/gemini-web-bot |
+| grok-register | Grok 账号批量注册自动化（工具项目，2,497 星，MIT）：GUI/CLI/WebUI、多邮箱来源、1-8 并发、代理池、grok2api 入池、SSO 风控筛查与 OIDC 导出；批量注册属平台条款灰区、账号易封，只索引未装不用 | https://github.com/AaronL725/grok-register |
 
 ## 数据与分析
 
