@@ -67,6 +67,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | muse-xkit | 免登录读 X 工具包（工具项目，372 星，MIT，已本地装）：读帖/评论/扒号时间线/关键词搜索/趋势榜/中文热榜 15 条命令，纯 Python 标准库零依赖，多通道回退（FxEmbed/Nitter/SearXNG/Exa/DDG 等），补 x_thread 不能搜索的短板；实测 status 通道矩阵与 search 出真实帖（索引腿非实时，约 15 秒）。装在 ~/workspace/custom-skills/local-muse-xkit/ | https://github.com/Jonnyhlkw/muse-xkit |
 | muse-gadget-sdk | Meta 官方开源硬件 SDK（@half_of_snow 2026-12-15 汇总帖称 3000+ 星，未实查）：把 ESP32、树莓派变成 Muse 的硬件外设，官方下场给 Muse 开硬件接口。只索引未本地装 | https://github.com/facebookincubator/muse-gadget-sdk |
 | awesome-muse-skills | Muse 技能总目录（@half_of_snow 2026-12-15 汇总，自述 2384 个技能）：查全用，与本库互补。只索引未本地装 | https://github.com/aicodedecode/awesome-muse-skills |
+| muse增强生态9选（half_of_snow） | Muse 增强生态合集帖（9 个，2026-12-15 实查星数）：muse-starter（barkleesanders，1星，140技能+36子代理一键装）、muse-skills（niclydon，1星，防幻觉防编造）、muse-skills生活向（ExaltedTunic，1星，18技能）、muse-mcp-adapter（sept-usc，3星，自托管MCP网关）、muse-mcp（gustavomunix，0星，Claude Code调度Muse）、ai-collaboration-rules（x-half，6星，规矩固化技能）、muse-avatar-prompts-that-pass（thelushtrends，0星，捏脸过审提示词）、voice-clone-tts（x-half，118星，零显卡声音克隆，此前评估悬置一并收录）、code-driven-mv-skill（x-half，58星，代码逐帧画MV）。多数新生小仓未验证，只索引未装，挑装前逐个审 | https://x.com/half_of_snow/status/2132863773463720321 |
 
 ---
 
