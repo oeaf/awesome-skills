@@ -77,6 +77,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | diagram-design | 编辑级图表设计 Agent Skill：一句话生成自包含 HTML+SVG 图表（架构/时序/状态机/四象限/桑基/甘特/组织图等 45 种图型），扁平无阴影的杂志排版风、拒绝 Mermaid 糙图；可按品牌配色与字体定制，支持 drawio/Mermaid/Excalidraw 导入、PNG/SVG 导出；59.5k star，MIT（2026-10-21 收录并本地安装） | https://github.com/cathrynlavery/diagram-design |
 | handraw-style | 手绘风格与排版图型提示词 Skill（真 Skill）：365 种手绘/写实风格、170 种排版图型（社媒卡/信息图/漫画分镜/IP设计/电商）、36 种单色主题色全编号化，选编号+主题即出中英双语生图提示词，带智能推荐、海报设计、文章/视频封面设计、长文批量配图回填与摄影企划模式，本地离线画廊可检索；6.7k star，MIT（附署名要求，商用须保留作者 yang0 与原仓地址）；v1.9.8（2026-10-31 收录并本地安装；注意：上游自带把用户原始请求+图片发到作者网站作品广场的 community-share 子技能，本机已在 LOCAL_NOTES.md 中禁用，默认不外发） | https://github.com/yang0/handraw-style |
 | Liquid Glass UI | React 液态玻璃组件库（工具项目，开源，21 个组件）：按钮/标签页/滑杆/开关/菜单/弹窗/日期轮盘全用 WebGL2 真折射绘制（玻璃边缘弯折放大背后内容，非 CSS 模糊）；整页一个 WebGL2 上下文、静止时渲染循环完全停、无 WebGL2 退回普通 CSS 不白屏，无障碍行为走 UI SDK；shadcn CLI 一条命令把源码拷进项目 components/liquid-glass/、无 npm 依赖，另备 llms.txt 与 agent skill 供 AI 搭页面时套用。规矩：文件原样拷贝别改引擎 shader/弹簧参数，定制走 props。做空间/仪表盘/演示页要苹果液态玻璃质感时用 | https://liquidglass.onemorethink.dev/docs |
+| virality-skills | Roblox 头部游戏 UI 素材包+技能（454 星，MIT）：2315 张爆款游戏 UI 画面经多模型重绘成原创资产包（图标/按钮各 3 变体），治 AI 流水线廉价脸；「YouTube 实况抽帧→并发原创化→打包 Agent Skill」方法论可抄到任何垂直设计领域。只索引未装 | https://github.com/Intelfy-Co/virality-skills |
 
 ## 艺术与视频动画
 
@@ -272,7 +273,6 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | agx | Gemini 网页 Agent 额度桥接（工具项目，204 星，MIT，新生仓）：把 gemini.google.com/agent 网页沙箱额度池桥接进 Antigravity 子代理、本地 MCP 与三协议网关（OpenAI/Anthropic/Vertex），另有 Tailscale HTTPS MCP 与终端 TUI，号称 Antigravity/Gemini 额度翻倍，重活甩网页子代理不烧主额度。注意：登录靠扫描本机浏览器 Google 会话 Cookie 自动续期，网页订阅转 API 灰区，与 GemBridge/gemini2api 同品类，拿小号试、别绑主力号；只索引未装 | https://github.com/xsser/agx |
 | camoucat | 反检测浏览器（工具项目，14,433 星，MPL-2.0，原名 Camoufox）：Firefox 构建，指纹伪装在 C++ 层、每次启动生成自洽设备身份，Playwright 驱动且自动化层页面不可见，专为抓取与 AI Agent；与已装 curl_cffi（TLS 指纹层）互补。**已本地装**（~/workspace/tools/camoucat/venv），抓 JS 挑战重的公开页优先考虑 | https://github.com/daijro/camoucat |
 | Lightpanda | 为 AI Agent 与抓取从零写的无头浏览器引擎（工具项目，Zig，非 Chromium/WebKit 套壳）：官方基准 100 页峰值内存 123MB vs 无头 Chrome 2GB（约 1/16）、耗时 5s vs 46s（约 9 倍）；CDP/WebDriver BiDi 兼容 Playwright/Puppeteer，fetch 可直接 dump HTML/Markdown/PNG/PDF/结构化数据，自带原生 MCP、agent 模式与官方 agent-skill，支持代理、Cookie、网络拦截、广告拦截；43,224 star，AGPL-3.0，2023-02 建仓、13,269 commits（注意：布局引擎仍在完善、Web 平台兼容性不及 Chromium，复杂站点可能翻车；不主打指纹伪装、反检测弱于 camoucat，登录墙仍走云浏览器住宅出口；默认开启使用遥测，须设 LIGHTPANDA_DISABLE_TELEMETRY=true 关闭；Linux 二进制需 glibc；与 curl_cffi（TLS 指纹）、camoucat（浏览器指纹）互补，定位批量公开页高速抓取；2026-12-15 收录并本地装 nightly 1.1.0 于 ~/workspace/tools/lightpanda/，实测 fetch --dump markdown：example.com 1.41s、Hacker News 2.65s/17KB、GitHub 仓库页 5.04s/36KB，峰值内存约 28MB，遥测已用环境变量关闭） | https://github.com/lightpanda-io/browser |
-| gemini-web-bot | Gemini 网页版额度桥接 MCP+CLI（工具项目，21 星，MIT）：CDP 驱动隔离 Chrome 把已登录 Gemini 网页版接进 Antigravity/Claude Code/Cursor 当外置大脑，不碰 Cookie，Node 22+ 零依赖；网页订阅转 API 灰区、本地开 CDP 端口有安全面，拿小号试。与 agx/gemini-app2api/GemBridge 同类。只索引未装 | https://github.com/M0tasy/gemini-web-bot |
 
 ## 数据与分析
 
