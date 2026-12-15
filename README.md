@@ -192,7 +192,6 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | deja-vu | 跨 Agent 共享本地记忆（工具项目，vshulcz，Go 单文件约 18.6MB）：原地索引本机 54 款编码 Agent（Claude Code/Codex/Cursor/Gemini CLI/Antigravity/Pi/OpenCode 等）已有的会话日志，SQLite FTS5 本地检索、零 LLM 调用零 API 费，MCP 只暴露 1 个工具约 477 tokens；支持跨工具交接（deja handoff 打包目标/决定/改过的文件/未完工作）、压缩前自动留底防失忆、代码恢复与归因（restore/blame 查哪次会话改的）、SSH 加密跨机同步，索引时自动打码凭据；1,889 star，MIT，86 个 Release，官方基准称 13.6 秒索引 19,195 个会话、重复任务 Token 省 58%（注意：基准为作者自测；它会读本机全部 Agent 会话日志、安装时往各 Agent 写 MCP/钩子与指导文件，装前审清范围；Muse 本身不在支持名单，与现有记忆体系是互补不是替代，zk 待命的既定口径不变；2026-12-15 评估，只索引未本地装） | https://github.com/vshulcz/deja-vu |
 | FishAgent | 自托管的闲鱼卖家运营平台（工具项目，278 星，TypeScript，AGPL-3.0）：以 Agent 为核心，把对话、商品、订单接进同一套工作流——AI 客服自动回复（按需查买家对话、商品知识库与订单再生成回复）、商品管理与订单同步、付款后自动发货（文本/卡密交付）、多用户协作；账号自动化在闲鱼平台规则上属灰区，真要用须拿小号试、别绑主号（2026-12-09 收录，只索引未本地装） | https://github.com/chemmhi/FishAgent |
 | xiaozhi-assent（小星） | 旧安卓手机改儿童 AI 语音机器人（Gitee 项目，0 星 3 Fork、无开源许可证）：基于 eiriksgata/xiaozhi-client-flutter 改造，作者在 2016 年红米 4（Android 6）跑通——离线自定义唤醒词、免提连续对话可插话打断、机器人表情脸、时钟天气、在线点歌、长期记忆、儿童全屏锁定；手机管唤醒与界面，任意 Linux 服务器 Docker 跑 xiaozhi-esp32-server 做 ASR/LLM/TTS，LLM 走 OpenAI 兼容接口（实测 qwen3.6-flash 每月几块钱）。注意：作者声明仅个人学习家庭使用、勿商用 | https://gitee.com/lanyacp/xiaozhi-assent |
-| WhisperX | 语音转写增强工具（工具项目，26,820 星，BSD-2-Clause）：Whisper 底座+词级时间戳+说话人区分+VAD 防幻觉，large-v2 约 70 倍实时，多语种本地 CPU/GPU 可跑；视频字幕/自动剪辑/会议播客转写对口。pip install whisperx。只索引未装 | https://github.com/m-bain/whisperX |
 
 ## 开发与工程
 
@@ -273,6 +272,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | agx | Gemini 网页 Agent 额度桥接（工具项目，204 星，MIT，新生仓）：把 gemini.google.com/agent 网页沙箱额度池桥接进 Antigravity 子代理、本地 MCP 与三协议网关（OpenAI/Anthropic/Vertex），另有 Tailscale HTTPS MCP 与终端 TUI，号称 Antigravity/Gemini 额度翻倍，重活甩网页子代理不烧主额度。注意：登录靠扫描本机浏览器 Google 会话 Cookie 自动续期，网页订阅转 API 灰区，与 GemBridge/gemini2api 同品类，拿小号试、别绑主力号；只索引未装 | https://github.com/xsser/agx |
 | camoucat | 反检测浏览器（工具项目，14,433 星，MPL-2.0，原名 Camoufox）：Firefox 构建，指纹伪装在 C++ 层、每次启动生成自洽设备身份，Playwright 驱动且自动化层页面不可见，专为抓取与 AI Agent；与已装 curl_cffi（TLS 指纹层）互补。**已本地装**（~/workspace/tools/camoucat/venv），抓 JS 挑战重的公开页优先考虑 | https://github.com/daijro/camoucat |
 | Lightpanda | 为 AI Agent 与抓取从零写的无头浏览器引擎（工具项目，Zig，非 Chromium/WebKit 套壳）：官方基准 100 页峰值内存 123MB vs 无头 Chrome 2GB（约 1/16）、耗时 5s vs 46s（约 9 倍）；CDP/WebDriver BiDi 兼容 Playwright/Puppeteer，fetch 可直接 dump HTML/Markdown/PNG/PDF/结构化数据，自带原生 MCP、agent 模式与官方 agent-skill，支持代理、Cookie、网络拦截、广告拦截；43,224 star，AGPL-3.0，2023-02 建仓、13,269 commits（注意：布局引擎仍在完善、Web 平台兼容性不及 Chromium，复杂站点可能翻车；不主打指纹伪装、反检测弱于 camoucat，登录墙仍走云浏览器住宅出口；默认开启使用遥测，须设 LIGHTPANDA_DISABLE_TELEMETRY=true 关闭；Linux 二进制需 glibc；与 curl_cffi（TLS 指纹）、camoucat（浏览器指纹）互补，定位批量公开页高速抓取；2026-12-15 收录并本地装 nightly 1.1.0 于 ~/workspace/tools/lightpanda/，实测 fetch --dump markdown：example.com 1.41s、Hacker News 2.65s/17KB、GitHub 仓库页 5.04s/36KB，峰值内存约 28MB，遥测已用环境变量关闭） | https://github.com/lightpanda-io/browser |
+| gemini-web-bot | Gemini 网页版额度桥接 MCP+CLI（工具项目，21 星，MIT）：CDP 驱动隔离 Chrome 把已登录 Gemini 网页版接进 Antigravity/Claude Code/Cursor 当外置大脑，不碰 Cookie，Node 22+ 零依赖；网页订阅转 API 灰区、本地开 CDP 端口有安全面，拿小号试。与 agx/gemini-app2api/GemBridge 同类。只索引未装 | https://github.com/M0tasy/gemini-web-bot |
 
 ## 数据与分析
 
