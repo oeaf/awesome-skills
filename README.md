@@ -192,6 +192,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | deja-vu | 跨 Agent 共享本地记忆（工具项目，vshulcz，Go 单文件约 18.6MB）：原地索引本机 54 款编码 Agent（Claude Code/Codex/Cursor/Gemini CLI/Antigravity/Pi/OpenCode 等）已有的会话日志，SQLite FTS5 本地检索、零 LLM 调用零 API 费，MCP 只暴露 1 个工具约 477 tokens；支持跨工具交接（deja handoff 打包目标/决定/改过的文件/未完工作）、压缩前自动留底防失忆、代码恢复与归因（restore/blame 查哪次会话改的）、SSH 加密跨机同步，索引时自动打码凭据；1,889 star，MIT，86 个 Release，官方基准称 13.6 秒索引 19,195 个会话、重复任务 Token 省 58%（注意：基准为作者自测；它会读本机全部 Agent 会话日志、安装时往各 Agent 写 MCP/钩子与指导文件，装前审清范围；Muse 本身不在支持名单，与现有记忆体系是互补不是替代，zk 待命的既定口径不变；2026-12-15 评估，只索引未本地装） | https://github.com/vshulcz/deja-vu |
 | FishAgent | 自托管的闲鱼卖家运营平台（工具项目，278 星，TypeScript，AGPL-3.0）：以 Agent 为核心，把对话、商品、订单接进同一套工作流——AI 客服自动回复（按需查买家对话、商品知识库与订单再生成回复）、商品管理与订单同步、付款后自动发货（文本/卡密交付）、多用户协作；账号自动化在闲鱼平台规则上属灰区，真要用须拿小号试、别绑主号（2026-12-09 收录，只索引未本地装） | https://github.com/chemmhi/FishAgent |
 | xiaozhi-assent（小星） | 旧安卓手机改儿童 AI 语音机器人（Gitee 项目，0 星 3 Fork、无开源许可证）：基于 eiriksgata/xiaozhi-client-flutter 改造，作者在 2016 年红米 4（Android 6）跑通——离线自定义唤醒词、免提连续对话可插话打断、机器人表情脸、时钟天气、在线点歌、长期记忆、儿童全屏锁定；手机管唤醒与界面，任意 Linux 服务器 Docker 跑 xiaozhi-esp32-server 做 ASR/LLM/TTS，LLM 走 OpenAI 兼容接口（实测 qwen3.6-flash 每月几块钱）。注意：作者声明仅个人学习家庭使用、勿商用 | https://gitee.com/lanyacp/xiaozhi-assent |
+| WhisperX | 语音转写增强工具（工具项目，26,820 星，BSD-2-Clause）：Whisper 底座+词级时间戳+说话人区分+VAD 防幻觉，large-v2 约 70 倍实时，多语种本地 CPU/GPU 可跑；视频字幕/自动剪辑/会议播客转写对口。pip install whisperx。只索引未装 | https://github.com/m-bain/whisperX |
 
 ## 开发与工程
 
