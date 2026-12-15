@@ -136,6 +136,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | ACE-Music-V1-Flash | ACE 团队本地版音乐生成模型（模型项目，1,517 星，建仓 2 天涨势猛，权重社区许可证、代码 Apache-2.0）：一条提示词出最长 10 分钟 48kHz 立体声整首歌，30 种语言，流式生成边写边听，自带桌面 App/网页/CLI/HTTP API/agent skill；WildSongBench 开源模型综合与质量分最高，帖称 Artificial Analysis 全球第一。8GB 显卡可跑，Mac 有 MLX 4bit 档（语言模型 1.1GB+DiT 5.9GB+草稿 3.1GB+解码器 0.8GB），16GB Mac mini 账面可跑。注意：权重非 Apache、商用卖歌须看社区许可证条款；与库内 ACE-Step 本体并列，本地 AI 音乐更强候选 | https://github.com/ACE-Music/ACE-Music-V1-Flash |
 | autochart | 本地 AI 谱面生成器（工具项目，69 星，AGPL-3.0）：任意歌曲自动写吉他/贝斯/Pro Drums/人声谱面，导出 Clone Hero/YARG 可玩谱面；模型全本地 ONNX（首启下约 708MB）、不上云、Mac Apple Silicon 有 dmg；可补齐已有谱面缺的声部/难度。注意模型权重非商业许可，生成谱面归用户。只索引未装 | https://github.com/dvar0/autochart |
 | MiniMax-Music3 | MiniMax 开源音乐模型（模型项目，HF 下载 5,876、Likes 1,567，实查 2026-12-15，许可证未标注）：帖称效果仅次于 Suno V5.5，最长生成 5 分钟歌曲，提示词编排结构/人声/节奏/歌词，HF 有在线体验 Space；与 ACE-Step、ACE Music v1 Flash 同为本地生歌候选，对位 AI 音乐线。只索引未装 | https://huggingface.co/MiniMaxAI/MiniMax-Music3 |
+| 带货视频 MCP 三件套 | 生图/配音/剪辑一条龙（@Jonnyhlkw 组合）：replicate-mcp-server（7 星 MIT，批量生图与 B-Roll，需 Replicate 付费 key）+ elevenlabs-mcp（官方，1,562 星 MIT，多语种真人感配音，需 ElevenLabs key）+ ffmpeg-mcp-server（8 星 MIT，本地硬件加速裁静音/拼竖屏/烧字幕）。只索引未装 | https://github.com/elevenlabs/elevenlabs-mcp |
 
 ## 内容创作
 
