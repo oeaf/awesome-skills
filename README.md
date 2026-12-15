@@ -137,6 +137,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | autochart | 本地 AI 谱面生成器（工具项目，69 星，AGPL-3.0）：任意歌曲自动写吉他/贝斯/Pro Drums/人声谱面，导出 Clone Hero/YARG 可玩谱面；模型全本地 ONNX（首启下约 708MB）、不上云、Mac Apple Silicon 有 dmg；可补齐已有谱面缺的声部/难度。注意模型权重非商业许可，生成谱面归用户。只索引未装 | https://github.com/dvar0/autochart |
 | MiniMax-Music3 | MiniMax 开源音乐模型（模型项目，HF 下载 5,876、Likes 1,567，实查 2026-12-15，许可证未标注）：帖称效果仅次于 Suno V5.5，最长生成 5 分钟歌曲，提示词编排结构/人声/节奏/歌词，HF 有在线体验 Space；与 ACE-Step、ACE Music v1 Flash 同为本地生歌候选，对位 AI 音乐线。只索引未装 | https://huggingface.co/MiniMaxAI/MiniMax-Music3 |
 | 带货视频 MCP 三件套 | 生图/配音/剪辑一条龙（@Jonnyhlkw 组合）：replicate-mcp-server（7 星 MIT，批量生图与 B-Roll，需 Replicate 付费 key）+ elevenlabs-mcp（官方，1,562 星 MIT，多语种真人感配音，需 ElevenLabs key）+ ffmpeg-mcp-server（8 星 MIT，本地硬件加速裁静音/拼竖屏/烧字幕）。只索引未装 | https://github.com/elevenlabs/elevenlabs-mcp |
+| MOSS-TTS-Nano | 复旦开源纯 CPU 本地 TTS+语音克隆（4,789 星，Apache-2.0 可商用）：模型约 728MB、20 语言 48kHz 双声道，4 核可实时。已本地装 ~/workspace/tools/moss-tts-nano/（ONNX 版，仍需 CPU torch）实测：参考音裁 10 秒+单线程，6.16 秒中文纯合成约 9.5 秒；26 秒全长参考音会 OOM，WeTextProcessing 需 --disable-wetext-processing 绕过 | https://github.com/OpenMOSS/MOSS-TTS-Nano |
 
 ## 内容创作
 
