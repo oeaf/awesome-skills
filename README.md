@@ -281,6 +281,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | Lightpanda | 为 AI Agent 与抓取从零写的无头浏览器引擎（工具项目，Zig，非 Chromium/WebKit 套壳）：官方基准 100 页峰值内存 123MB vs 无头 Chrome 2GB（约 1/16）、耗时 5s vs 46s（约 9 倍）；CDP/WebDriver BiDi 兼容 Playwright/Puppeteer，fetch 可直接 dump HTML/Markdown/PNG/PDF/结构化数据，自带原生 MCP、agent 模式与官方 agent-skill，支持代理、Cookie、网络拦截、广告拦截；43,224 star，AGPL-3.0，2023-02 建仓、13,269 commits（注意：布局引擎仍在完善、Web 平台兼容性不及 Chromium，复杂站点可能翻车；不主打指纹伪装、反检测弱于 camoucat，登录墙仍走云浏览器住宅出口；默认开启使用遥测，须设 LIGHTPANDA_DISABLE_TELEMETRY=true 关闭；Linux 二进制需 glibc；与 curl_cffi（TLS 指纹）、camoucat（浏览器指纹）互补，定位批量公开页高速抓取；2026-12-15 收录并本地装 nightly 1.1.0 于 ~/workspace/tools/lightpanda/，实测 fetch --dump markdown：example.com 1.41s、Hacker News 2.65s/17KB、GitHub 仓库页 5.04s/36KB，峰值内存约 28MB，遥测已用环境变量关闭） | https://github.com/lightpanda-io/browser |
 | gemini-web-bot | Gemini 网页版额度桥接 MCP+CLI（工具项目，21 星，MIT）：CDP 驱动隔离 Chrome 把已登录 Gemini 网页版接进 Antigravity/Claude Code/Cursor 当外置大脑，不碰 Cookie，Node 22+ 零依赖；网页订阅转 API 灰区、本地开 CDP 端口有安全面，拿小号试。与 agx/gemini-app2api/GemBridge 同类。只索引未装 | https://github.com/M0tasy/gemini-web-bot |
 | grok-register | Grok 账号批量注册自动化（工具项目，2,497 星，MIT）：GUI/CLI/WebUI、多邮箱来源、1-8 并发、代理池、grok2api 入池、SSO 风控筛查与 OIDC 导出；批量注册属平台条款灰区、账号易封，只索引未装不用 | https://github.com/AaronL725/grok-register |
+| cf-borrowed-exit | CF 借出口部署包（工具项目，12 星，无许可证）：Cloudflare Pages 上跑 Worker 当前门，公共落地池主机作出口访问 CF 后目标、其余走 WARP，含香港住宅出口实测案例与 ASN 筛选+真拨验证法。注意：借的是陌生人机器、随时消失轮换，只对 CF 后目标有效；改环境变量再部署会被 CF 封项目，须一次定好只部署一次。只索引未装，部署前审 SKILL.md | https://github.com/free-dam-man/cf-borrowed-exit |
 
 ## 数据与分析
 
@@ -304,6 +305,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | openverse-sfx | 免费音效搜索：Openverse API 聚合 Freesound，英文关键词搜可商用音效，返回试听直链、时长和现成署名文案（2026-10-18 建库，接口已实测可用） | https://github.com/oeaf/openverse-sfx |
 | ai-video-styles | AI 视频风格选型手册：5 个 Claude 代码做视频工具归类（lemo-opuscar / huashu-art-motion / animate / xilo-opus-video / opus-video-skills），对比表+决策树+每家一页评估（2026-10-18 建库，4 家已逐一评估） | https://github.com/oeaf/ai-video-styles |
 | video-replica | 1:1 复刻爆款视频 Skill（自研，融合 @TWAISearch 锁人/四定妆/动作迁移/逐帧验收 + @LiEvancool 机器量硬数/10%网格/空词翻译 + 本地 ffmpeg/video-shots/video-scrub 工具链）：锁人→四张定妆照→实测拆解→动作迁移→干净背景→逐帧验收→清元数据，附人物锁定与拆解表模板。已本地装，仓库含 Agent 安装说明 | https://github.com/oeaf/video-replica-skill |
+| healing-couture-mv-director | 治愈系高定换装 MV 导演（用户自创风格，2026-12-15 建公开仓）：半真实 3D 雕刻艺术偶+高定视觉绘本，1:6~1:6.5 比例、极简脸+真实材质、4 大穿搭库，按歌词 2.5~4 秒一镜一换装出分镜+英文生图 Prompt+防崩 I2V 运镜。已本地装 | https://github.com/oeaf/healing-couture-mv-director |
 
 ---
 
