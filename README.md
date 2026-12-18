@@ -68,6 +68,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | muse-gadget-sdk | Meta 官方开源硬件 SDK（@half_of_snow 2026-12-15 汇总帖称 3000+ 星，未实查）：把 ESP32、树莓派变成 Muse 的硬件外设，官方下场给 Muse 开硬件接口。只索引未本地装 | https://github.com/facebookincubator/muse-gadget-sdk |
 | awesome-muse-skills | Muse 技能总目录（@half_of_snow 2026-12-15 汇总，自述 2384 个技能）：查全用，与本库互补。只索引未本地装 | https://github.com/aicodedecode/awesome-muse-skills |
 | muse增强生态9选（half_of_snow） | Muse 增强生态合集帖（9 个，2026-12-15 实查星数）：muse-starter（barkleesanders，1星，140技能+36子代理一键装）、muse-skills（niclydon，1星，防幻觉防编造）、muse-skills生活向（ExaltedTunic，1星，18技能）、muse-mcp-adapter（sept-usc，3星，自托管MCP网关）、muse-mcp（gustavomunix，0星，Claude Code调度Muse）、ai-collaboration-rules（x-half，6星，规矩固化技能）、muse-avatar-prompts-that-pass（thelushtrends，0星，捏脸过审提示词）、voice-clone-tts（x-half，118星，零显卡声音克隆，此前评估悬置一并收录）、code-driven-mv-skill（x-half，58星，代码逐帧画MV）。多数新生小仓未验证，只索引未装，挑装前逐个审 | https://x.com/half_of_snow/status/2132863773463720321 |
+| muse-hot-dance-director | Muse 热舞短片导演 Skill（真 Skill，jiajinchen211320-alt）：参考图加一句话生成 10 秒 9:16 竖屏热舞视频提示词——规格锁死（10.0 秒/24fps/参考图作第 0 帧）、构图锁死（固定低机位、头顶画高 28%、鞋尖 90%）、五锚点逐项核对参考图（发型/服装/配饰/妆容/鞋子）、节拍时间轴（0–2 秒钩子、约 5 秒扭身回眸、9.2 秒定格收尾）、手机直出质感写法与抽帧验收，附翻车实录、提示词模板和抽帧脚本；作者自述同套模板在抖音做到 1.36 万粉、单条最高 36.2 万播放（数据为作者截图口径，未独立核实）；12 星，MIT，2026-12-18 当天建仓、仓库太新（2026-12-18 收录，只索引未本地装） | https://github.com/jiajinchen211320-alt/muse-hot-dance-director |
 
 ---
 
