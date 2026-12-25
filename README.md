@@ -172,7 +172,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 
 | 名字 | 功能简介 | 项目地址 |
 | --- | --- | --- |
-| chinese-novelist-skill | AI 写中文小说：三层问答定大纲、逐章生成 10-50 章完整长篇（3000-5000 字/章），带创作记忆、中断续写、悬念钩子、自动校验重写；3.5k star，MIT（2026-10-14 收录） | https://github.com/PenglongHuang/chinese-novelist-skill |
+| chinese-novelist-skill | AI 写中文小说：三层问答定大纲、逐章生成 10-50 章完整长篇（3000-5000 字/章），带创作记忆、13 种悬念钩子、剧情连贯性检查、自动校验重写、断点续写，支持多 Agent 并行创作；6.7k star，MIT（2026-10-14 收录，12-25 刷新） | https://github.com/PenglongHuang/chinese-novelist-skill |
 | lieflat-less-ai-tone | 数据驱动的中文去 AI 味 Skill（真 Skill）：基于两轮语料研究（1,169 篇、约 520 万字、100+ 项指标、约 50 万次模型语义判断）筛出真能区分 AI 文与人写文的特征并按证据分层；流程是先出带指标、原文例句与改法的检测报告，用户确认后才最小改写并复测，反对禁用词表与乱改误伤；附检测/报告/结构/翻译腔脚本与完整实例；6,671 star（CC BY-NC 4.0：署名、非商用，商用需联系作者；语料以简体长文为主；2026-11-07 收录，只索引未本地装） | https://github.com/larashero3-dotcom/lieflat-less-ai-tone |
 | watermarks-remover | 清除 AI 内容出身标记的 Skill + 本地服务（混合体）：三层清理，不可见字符（零宽、异种空格、双向控制符、标签字符）、统计文本水印（绿名单、Gumbel 类与 SynthID-Text 类）靠改写处理、文件元数据（C2PA、EXIF、XMP、文档属性），覆盖图片、PDF、Office、EPUB、HTML、Markdown、音视频等三十余种格式；瘦客户端 Skill 调本地纯标准库 HTTP 服务（仅监听 127.0.0.1），另有自包含纯文本版 Skill 与写文件后自动检查的 hook，官方定位为处理自有内容的隐私与卫生清理，与本库 video-scrub 的清元数据属同一卫生线；26,555 star，MIT（双面性提示：同一能力也可用于把 AI 内容伪装成纯人写，条目按官方定位仅限自有内容场景；2026-11-07 收录，只索引未本地装） | https://github.com/guillaumemeyer/watermarks-remover |
 | ljg-skills | 李继刚的个人技能合集（26 个 ljg-* 真 Skill），以认知工具为主：概念解剖、追本之箭、降秩引擎、约束引擎、理解引擎、结构类比、机制研究、母题结构风洞；阅读类有拆书、论文阅读、伴读、信息提问机（文章抽成 Q-A 链）、古文精读；产出类有内容铸卡 ljg-card（文本铸成长图、全文卡、漫画、白板 PNG，依赖 Playwright 截图）、写作引擎 ljg-writes、单文件离线 HTML 演讲 ljg-present、商业模式画布与知识地图，另有圆桌讨论、关系与投资分析、盲区扫描（接微信读书）、单词精通等；原生面向 Codex，经 skills CLI 挑装或全装，双分支双格式：master 为 Org-mode，md 分支为 Markdown（通用生态用后者）；7,699 star，MIT，持续同步至 v1.17.126（2026-11-08 收录，只索引未本地装） | https://github.com/lijigang/ljg-skills |
