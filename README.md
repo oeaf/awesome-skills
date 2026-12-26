@@ -82,6 +82,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | elio-skills | 实战磨出的 Agent Skill 小集（真 Skill，Danehy，0 星，MIT，中英双版）：仓库审查与交付前 QA 等工作流从个人 agent 日常失败与纠正中脱敏导出，公开版只留方法与匿名教训、标注出处（风险：新生小仓、技能清单体量小；2026-12-25 每日雷达 75 分收录，只索引未本地装） | https://github.com/Danehy/elio-skills |
 | MuseDesk | Windows 文件夹桥（工具项目，upsilun，2026-12-25 建仓，0 星，MIT，实验性）：用共享文件夹作请求/回复通道让 Muse 调 Windows 固定动作，托盘助手处理、无网络监听、无任意 shell/键鼠、无无人值守审批（风险：exe 未签名、仅 Windows、依赖 Muse 文件访问权限、移动端未验证；2026-12-25 每日雷达 75 分收录，只索引未本地装） | https://github.com/upsilun/MuseDesk |
 | Muse 提示词库 2 件套 | @Gavin118118 2026-12-25 帖合并收录（只索引未装；他把两仓 315 条提示词扫毒后做成私人库：15 分类、视频 303/图片 12、自拍 Vlog 69/男友 POV 49/多镜头卡点 31，可预览搜索复制收藏评分、每日自动同步去重）：① apimodels/muse-video-prompts——205 条 X 上 Muse 视频提示词原文全引（68 位创作者、2026-09-17 至 11-04，逐条署名链原帖，多语言 README，附在线浏览与成本计算器；维护方是 API 平台 apimodels.app，推广性质自述，提示词本身可用、付费 API 链接别当背书）；② museaigen/awesome-muse-prompts（MIT）——132 条 Muse 视频/图片提示词（视频 120/图片 12、9 主题），封面点开看高清成片、一键启动提示词，站方 museaigen.com 同为推广导流。用法：只取提示词数据、不运行仓库代码、排除付费 API 与推广链接；与自研 ai-prompt-craft-library 分工——那边收写法拆解，这边是成品提示词素材池（2026-12-25 收录，两仓 README 实查） | https://github.com/apimodels/muse-video-prompts |
+| Muse 资源站 2 件套 | @XuLiuxyz 2026-12-25 圣诞大礼包帖合并收录（只索引）：① shipwithmuse.live——1,265 个 Muse 真实应用案例站（官网核实计数，案例含原帖链接，找玩法/对标翻这里；站内有赞助位、案例为网友自述未逐条核实）https://shipwithmuse.live/ ② nira.poi.jp/x-muse-tips——日本网友整理的 Muse 使用技巧百科（帖称 301 条、连吹牛玩法都标注，未逐条核实，日文）https://nira.poi.jp/x-muse-tips/ （同帖的 awesome-muse-skills 与 awesome-muse-prompts 库里已有，分别在第 70、84 行，不重复收；2026-12-26 收录） | https://shipwithmuse.live/ |
 
 ---
 
