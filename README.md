@@ -88,6 +88,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | no-bluff-muse-skills | 防嘴炮完成 Skill 三件套（真 Skill，MINNNNNNN9，5 星，MIT，2026-12-11 建仓）：proof_of_work 完成前先声明主张、复现问题、跑 checker 脚本验测试退出码/git diff/密钥与 TODO 扫描；evidence_code_review 每条发现附触发输入与实测输出否则降级为提问；root_cause_debugging 假设驱动排障；作者诚实公布评测暂无可测正确率差异（风险：checker 会执行项目测试命令、装前审脚本；2026-12-28 每日雷达 78 分收录，只索引未本地装） | https://github.com/MINNNNNNN9/no-bluff-muse-skills |
 | muse-space (coing-one) | Muse Space 48 模板库+Skill（coing-one，13 星，MIT）：48 个单文件 HTML 小应用模板分 AI 工作/效率/理财/健康/学习/生活六类，templates.json 机器可读索引，统一 Meta Astryx 设计令牌、深浅色自动、中英双语，数据存浏览器 localStorage 不上传，一句话让 Muse 照模板建 Space（风险：模板是静态 HTML+localStorage，与 Muse Space 正式库/定时刷新形态不同，搬用时要改数据层；2026-12-28 每日雷达 78 分收录，只索引未本地装） | https://github.com/coing-one/muse-space |
 | muse-space-async-jobs | Muse Space 异步任务队列模式+Skill（nakamo326，17 星，MIT）：Space 自有 DB 作事实源、JSONL 信号文件触发、轮询 hook 分发、agent worker 用 CAS 抢任务，附 action 契约/hook 脚本/worker 提示词/对账器/验证清单模板（风险：日文文档为主、hook 常驻轮询要算唤醒成本、模板须按自家 Space 改；2026-12-28 每日雷达 78 分收录，只索引未本地装） | https://github.com/nakamo326/muse-space-async-jobs |
+| MuseRooms | 把带屏智能音箱变 Muse 智能屏（muserooms，28 星，MIT，fork 自 nuitsjp/echo-muse）：Android kiosk 应用喊「Hey Muse」免手对话，待机屏是 Muse 可自改的动态房间+字幕、自定义桌面组件、蓝牙音乐卡、iPhone 通知/来电上屏，任务完成主动呼叫；主适配 Echo Show 5 一代/二代需刷 LineageOS（改造教程 muserooms/echo），Android 11+ 可装签名 APK（注意：仓龄 3 天、960x480 屏调优；刷机有变砖风险、保修失效；连接走 Muse Gadget SDK fork；2026-12-29 收录，只索引未安装） | https://github.com/muserooms/android |
 
 ---
 
