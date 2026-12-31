@@ -197,6 +197,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | Quixel Megascans（Epic 免费资产库） | Epic 官方照片级扫描资产库（源 @boooogifq 2026-12-29 帖，官方 2026-11-05 公告核实）：全库约 23,000 个资产在 Fab 上免费，3D 模型/材质/贴花/植物+44 款 Megaplants，1K–8K 多档；授权：商用可用、可训练 AI（2026-11 更新条款）、原始文件不可转售。用法：不用全下、缺什么逐个加库，让 AI 按场景风格先筛短清单。对抖音小游戏：写实场景素材/贴图参考与 AI 训练数据，但资产偏重型 3D、竖屏小游戏要用低档贴图或烘焙成 2D 再上（只索引未下载） | https://quixel.com/news/update-megascans-are-going-free-again |
 | Sonniss GDC 音效礼包（免费商用音效库） | 专业音效平台 Sonniss 每年 GDC 免费礼包（源 @hodu382759 2026-12-30 帖，官网直连被 CF 挡、以下为帖内口径未独立核实）：2015–2026 历史全集超 214GB，2026 年包 7.47GB/347 个文件（动漫战斗/冷兵器/魔法/雨雷城市环境/UI/转场等）；授权帖称全球终身、商用不限项目数、可剪辑混音、免署名免版税，禁单独打包转卖/再分发、禁未授权 AI 训练。下载：官网按年份选 ZIP，今年包另有 Google Drive 镜像。用法：下后把文件名给 AI 按环境/UI/转场建中文索引再检索，别全量堆硬盘。与 sfx-kit（CC0 代码合成 320 种）分工：Sonniss 是真实录音大库、体积大需筛选转码（只索引未下载） | https://sonniss.com/gameaudiogdc/ |
 | Zokko Cat 3D（开源3D家猫资产） | zokko-dev/zokko-cat-3d（15星，MIT，2026-12-29建仓，源@BeyondTheBoxCN 2026-12-30帖）：97根骨、79套日常动作（走/舔毛/打盹/扑球/爬台阶、放着自己活动）、8花色，写实毛发与手绘卡通一键切换；Three.js(WebGPU)+UE5.9版，Blender/FBX/GLB全格式，代码模型MIT商用免费。适合独立游戏互动伙伴/桌面宠物/四足绑骨教材；多只同屏做减骨与毛发LOD（近逐根远毛片）。仓龄2天、星数小，资产质量未实测（只索引未下载） | https://github.com/zokko-dev/zokko-cat-3d |
+| game-mechanics-skill（20游戏上瘾机制Skill） | luisMDev/game-mechanics-skill（394星，2026-12-30建仓）：把@gognaa「20个游戏上瘾机制」图解卡非官方转录成Claude Code skill文本（机制/提示词归原作者，许可证未核）——风险收益/见好就收/连击条/完美时机/三选一/协同/硬克制/一资源两用/预警危险/战力跃升/翻盘/缩圈/差一点/瞬间重开/惊喜奖励/幽灵竞速/隐藏捷径/张弛/工具开图/系统碰撞。用法挑3个喂AI对照代码关卡改；要点版已存提示词库第13篇（只索引未装） | https://github.com/luisMDev/game-mechanics-skill |
 
 ## 内容创作
 
