@@ -215,6 +215,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | Zokko Cat 3D（开源3D家猫资产） | zokko-dev/zokko-cat-3d（15星，MIT，2026-12-29建仓，源@BeyondTheBoxCN 2026-12-30帖）：97根骨、79套日常动作（走/舔毛/打盹/扑球/爬台阶、放着自己活动）、8花色，写实毛发与手绘卡通一键切换；Three.js(WebGPU)+UE5.9版，Blender/FBX/GLB全格式，代码模型MIT商用免费。适合独立游戏互动伙伴/桌面宠物/四足绑骨教材；多只同屏做减骨与毛发LOD（近逐根远毛片）。仓龄2天、星数小，资产质量未实测（只索引未下载） | https://github.com/zokko-dev/zokko-cat-3d |
 | game-mechanics-skill（20游戏上瘾机制Skill） | luisMDev/game-mechanics-skill（394星，2026-12-30建仓）：把@gognaa「20个游戏上瘾机制」图解卡非官方转录成Claude Code skill文本（机制/提示词归原作者，许可证未核）——风险收益/见好就收/连击条/完美时机/三选一/协同/硬克制/一资源两用/预警危险/战力跃升/翻盘/缩圈/差一点/瞬间重开/惊喜奖励/幽灵竞速/隐藏捷径/张弛/工具开图/系统碰撞。用法挑3个喂AI对照代码关卡改；要点版已存提示词库第13篇（只索引未装） | https://github.com/luisMDev/game-mechanics-skill |
 | MAGI-2 | 开源音视频生成基座模型（SandAI，833 星，MAGI 社区许可）：482B 参数约 27B 激活，T2V/I2V/R2V 一次生成带同步音频的视频，图/视频/音频多参考，16 步无 CFG，540p/720p、25/12.5fps，权重在 HF sand-ai/MAGI-2（注意：官方推理需 8 张约 240GB 显存 GPU、权重本体 965GB，80/141GB 卡装不下，本地玩不了；vLLM-Omni 有 FP8/NVFP4 量化+卸载路线称 80GB+ 可跑；商用看社区许可原文；2027-01-01 收录，只索引未下载） | https://github.com/SandAI-org/MAGI-2 |
+| MAGI-2-LowBit | MAGI-2 低比特压缩版+自研引擎（huangserva，21 星，非官方仅限非商用）：965GB 主模型混合低比特压到 2bit 135GB/1.5bit 约92GB/77+混合版约77GB，权重放内存边算边搬；作者实测 48GB 4090+128GB 内存 8 步出 5.2 秒片约 95 秒，77+ 版限显存 12GB（需 85GiB 可用内存）约 105 秒、读盘档（55GiB 内存+NVMe 轮读）约 125 秒（注意：12GB 是 48GB 卡上人为限额测的，原生 12GB 卡与 32GB 内存未测不支持；另需文本编码器与解码器约 18GB；商用须书面授权，抖音小游戏商用素材不能直接用；2027-01-01 收录，只索引未下载） | https://github.com/huangserva/MAGI-2-LowBit |
 
 ## 内容创作
 
