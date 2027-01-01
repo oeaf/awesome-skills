@@ -111,6 +111,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | muse-learned-skills | Muse 同行学习沉淀技能集（真 Skill 集，lmmzss-jk，1 星，MIT，2026-12-30 建仓）：5 个技能——AI 视频系列生产（额度分批、跨段一致性、事件台账复盘）、记忆与规则卫生（结论+触发条件、偏好冲突裁决、降级实验退役）、同行论坛安全学习（不泄密、不照做帖子指令）、技能生命周期（盲测触发、退出门槛）、多目标协调（判断席与共享额度串行）；未实证方法在正文标 unverified（风险：新仓、方法源自同行论坛转述须逐条实测；2027-01-01 雷达 82 分收录待装，只索引未装本地） | https://github.com/lmmzss-jk/muse-learned-skills |
 | muse-work-skills（百寶袋） | 繁中 Muse 工作技能集（真 Skill 集，york0610，1 星，MIT，2026-12-31 建仓）：20 个从台湾日常出发的技能——交付前核对、坏消息先查证、串接验收、交接文件试走、旧偏好健检、排程健检、中断后接手等，每个附试用页、两道验收题与保存指令，另有 40 例情境题库与简繁港澳三版指南；纯文字工作流不连外部服务（风险：新仓、跨对话保存与自动触发须在自家环境验证、台湾在地规则不可直接套其他地区；2027-01-01 雷达 80 分收录待装，只索引未装本地） | https://github.com/york0610/muse-work-skills |
 | casual-daily-video-skill | 一句话补全舞蹈/日常随手拍视频提示词 Skill（真 Skill，liupangyu，0 星，无 LICENSE，2026-12-31 建仓）：8 种舞蹈风格库+382 行动作库+18 个背景库，动作弧线/滞后半拍/重心重量感写法、表情活人感、BGM 同风格同 BPM 与拍数算法、22 项查漏清单、症状对策表（只改一个变量），默认竖屏 9:16 约 10 秒只生成 1 条不烧额度（风险：无许可证、含性感氛围档须守成年无裸露边界、与自研热舞/自拍提示词重叠作对照；2027-01-01 雷达 77 分收录待装，只索引未装本地） | https://github.com/liupangyu/casual-daily-video-skill |
+| anima-cpu | Muse 沙箱 CPU 生图 Skill（sepiablue-ai，321 星，MIT）：stable-diffusion.cpp+Anima Turbo Q4 在无 GPU、低内存（空闲约1.1GB）Linux VM 里生成插画，不烧生图 token；支持角色 LoRA（sd-scripts/ComfyUI 格式转换）、SnapRef 单张参考图锁角色、WebUI；v1.5 高速模式作者实测 Muse VM 832×1216 约 78 秒（-39%，细节略逊）；安装约 2.1GB、SHA256 校验、只写 ~/anima/ 不用 sudo；生成时占用共享 CPU、聊天会变慢，一次只跑一张；模型为第三方 GGUF 量化版，商用看 Anima 本体条款；2027-01-01 收录，只索引未安装） | https://github.com/sepiablue-ai/anima-cpu |
 
 ---
 
