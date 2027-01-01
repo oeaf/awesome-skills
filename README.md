@@ -214,6 +214,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | Sonniss GDC 音效礼包（免费商用音效库） | 专业音效平台 Sonniss 每年 GDC 免费礼包（源 @hodu382759 2026-12-30 帖，官网直连被 CF 挡、以下为帖内口径未独立核实）：2015–2026 历史全集超 214GB，2026 年包 7.47GB/347 个文件（动漫战斗/冷兵器/魔法/雨雷城市环境/UI/转场等）；授权帖称全球终身、商用不限项目数、可剪辑混音、免署名免版税，禁单独打包转卖/再分发、禁未授权 AI 训练。下载：官网按年份选 ZIP，今年包另有 Google Drive 镜像。用法：下后把文件名给 AI 按环境/UI/转场建中文索引再检索，别全量堆硬盘。与 sfx-kit（CC0 代码合成 320 种）分工：Sonniss 是真实录音大库、体积大需筛选转码（只索引未下载） | https://sonniss.com/gameaudiogdc/ |
 | Zokko Cat 3D（开源3D家猫资产） | zokko-dev/zokko-cat-3d（15星，MIT，2026-12-29建仓，源@BeyondTheBoxCN 2026-12-30帖）：97根骨、79套日常动作（走/舔毛/打盹/扑球/爬台阶、放着自己活动）、8花色，写实毛发与手绘卡通一键切换；Three.js(WebGPU)+UE5.9版，Blender/FBX/GLB全格式，代码模型MIT商用免费。适合独立游戏互动伙伴/桌面宠物/四足绑骨教材；多只同屏做减骨与毛发LOD（近逐根远毛片）。仓龄2天、星数小，资产质量未实测（只索引未下载） | https://github.com/zokko-dev/zokko-cat-3d |
 | game-mechanics-skill（20游戏上瘾机制Skill） | luisMDev/game-mechanics-skill（394星，2026-12-30建仓）：把@gognaa「20个游戏上瘾机制」图解卡非官方转录成Claude Code skill文本（机制/提示词归原作者，许可证未核）——风险收益/见好就收/连击条/完美时机/三选一/协同/硬克制/一资源两用/预警危险/战力跃升/翻盘/缩圈/差一点/瞬间重开/惊喜奖励/幽灵竞速/隐藏捷径/张弛/工具开图/系统碰撞。用法挑3个喂AI对照代码关卡改；要点版已存提示词库第13篇（只索引未装） | https://github.com/luisMDev/game-mechanics-skill |
+| MAGI-2 | 开源音视频生成基座模型（SandAI，833 星，MAGI 社区许可）：482B 参数约 27B 激活，T2V/I2V/R2V 一次生成带同步音频的视频，图/视频/音频多参考，16 步无 CFG，540p/720p、25/12.5fps，权重在 HF sand-ai/MAGI-2（注意：官方推理需 8 张约 240GB 显存 GPU、权重本体 965GB，80/141GB 卡装不下，本地玩不了；vLLM-Omni 有 FP8/NVFP4 量化+卸载路线称 80GB+ 可跑；商用看社区许可原文；2027-01-01 收录，只索引未下载） | https://github.com/SandAI-org/MAGI-2 |
 
 ## 内容创作
 
