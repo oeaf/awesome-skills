@@ -223,6 +223,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | Pixabay API | 免费素材 API（图片/视频/音乐/音效，600 万+ 素材）：注册拿免费 Key，发帖人称每分钟 100 次调用、支持高清/4K、按 Pixabay 授权条款可商用，接 Agent 按需找素材剪片（注意：官方文档页本次抓取被拦、限额与条款未独立核实，以 pixabay.com/api/docs 为准；商用前逐条看素材授权；2027-01-02 收录，只索引未注册） | https://pixabay.com/api/docs/ |
 | doubao-web2api | 豆包网页版变本地 API（bujianhe，5 星，MIT）：Playwright 驱动真实登录 Chrome 操作页面（非逆向接口），生图（Seedream 5.5）/文生视频/首尾帧图生视频（Seedance 2.0 Mini/Fast），多账号号池自动切换冷却、同账号多 tab 并发，OpenAI 兼容接口+CLI+Python 库+MCP+管理界面，可选去水印（注意：走豆包每日免费额度非无限，多账号自动化与去水印有风控合规风险、只用小号；视频约 5–10 分钟/条，偶发人机验证需手动过；2027-01-02 收录，只索引未部署） | https://github.com/bujianhe/doubao-web2api |
 | 绿豆 TTS（lvdou-tts） | 89KB 中文 TTS（di404，463 星，源码 MIT）：砍掉神经声码器、传统信号处理渲染声带气流+微型网络预测基频滤波，浏览器离线直接跑，在线试听 di404.github.io/lvdou-tts；100 句测试汉字错误率 2.82%、NISQA 4.32（注意：语音/拼音模型不在 MIT 范围、基于标贝语料暂限非商用——抖音小游戏商用别直接塞；输入是拼音、汉字转拼音靠芝麻 TTS 模型；2027-01-02 收录，只索引未下载） | https://github.com/di404/lvdou-tts |
+| MAGI-2-FITQ | MAGI-2 482B 混合精度量化版（IHaBiS，HF likes 32，MAGI Community License）：FITQ 2.0 敏感度分配量化把 ~960GB 压到 152.26GB（2.25bpw）/99.17GB（1.35bpw），NVMe 流式+RAM 缓存让小显存能跑，配 ComfyUI 工作流（IHaBiS02/ComfyUI-MAGI2-FITQ）（注意：作者实测 4090 上 720p 5.2 秒要 28–58 分钟、4GB 笔记本 640×368 要 28.8 分钟且每步读盘 91.7GB——能跑≠能用；主机 RAM 32–128GB 级；与 MAGI-2-LowBit 同类二选一；2027-01-02 收录，只索引未下载） | https://huggingface.co/IHaBiS/MAGI-2-FITQ |
 
 ## 内容创作
 
