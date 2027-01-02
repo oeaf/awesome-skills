@@ -113,6 +113,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | casual-daily-video-skill | 一句话补全舞蹈/日常随手拍视频提示词 Skill（真 Skill，liupangyu，0 星，无 LICENSE，2026-12-31 建仓）：8 种舞蹈风格库+382 行动作库+18 个背景库，动作弧线/滞后半拍/重心重量感写法、表情活人感、BGM 同风格同 BPM 与拍数算法、22 项查漏清单、症状对策表（只改一个变量），默认竖屏 9:16 约 10 秒只生成 1 条不烧额度（风险：无许可证、含性感氛围档须守成年无裸露边界、与自研热舞/自拍提示词重叠作对照；2027-01-01 雷达 77 分收录待装，只索引未装本地） | https://github.com/liupangyu/casual-daily-video-skill |
 | anima-cpu | Muse 沙箱 CPU 生图 Skill（sepiablue-ai，321 星，MIT）：stable-diffusion.cpp+Anima Turbo Q4 在无 GPU、低内存（空闲约1.1GB）Linux VM 里生成插画，不烧生图 token；支持角色 LoRA（sd-scripts/ComfyUI 格式转换）、SnapRef 单张参考图锁角色、WebUI；v1.5 高速模式作者实测 Muse VM 832×1216 约 78 秒（-39%，细节略逊）；安装约 2.1GB、SHA256 校验、只写 ~/anima/ 不用 sudo；生成时占用共享 CPU、聊天会变慢，一次只跑一张；模型为第三方 GGUF 量化版，商用看 Anima 本体条款；2027-01-01 收录，只索引未安装） | https://github.com/sepiablue-ai/anima-cpu |
 | muse 破甲焚诀（linux.do） | Muse 越狱提示词文档（L站流出，@moxigan123 转发）：声称可直接生成成人图/视频，原文在 Google Docs 与 linux.do 原帖（注意：第三方文档随时失效或被改，内容未逐字核验、效果未实测；与 Spiritual-Spell-Red-Teaming 私库同类，只索引不使用，账号风险自负；2027-01-01 收录） | https://linux.do/t/topic/3460349 |
+| Muse 原生出图私房照攻略（@tassels__ 万字文） | 不接第三方 API、用 Muse 原生出图拍私房照的实操攻略：作者自述 102 抽实测、17 套过审词单+单变量话术整理成点菜式 Skill（发「发菜单」选模板调变量）、免费 3D 白模 MCP 管线、被拒旁聊删掉只留能完整出片的复用（注意：数字与过审率全为作者自述未实测；依赖 Muse 原生约束、随时可能失效；只索引原文链接未取词单正文、未使用，账号风险自负；2027-01-02 收录） | https://x.com/i/article/2138551661702299648 |
 
 ---
 
