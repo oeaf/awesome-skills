@@ -114,6 +114,10 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | anima-cpu | Muse 沙箱 CPU 生图 Skill（sepiablue-ai，321 星，MIT）：stable-diffusion.cpp+Anima Turbo Q4 在无 GPU、低内存（空闲约1.1GB）Linux VM 里生成插画，不烧生图 token；支持角色 LoRA（sd-scripts/ComfyUI 格式转换）、SnapRef 单张参考图锁角色、WebUI；v1.5 高速模式作者实测 Muse VM 832×1216 约 78 秒（-39%，细节略逊）；安装约 2.1GB、SHA256 校验、只写 ~/anima/ 不用 sudo；生成时占用共享 CPU、聊天会变慢，一次只跑一张；模型为第三方 GGUF 量化版，商用看 Anima 本体条款；2027-01-01 收录，只索引未安装） | https://github.com/sepiablue-ai/anima-cpu |
 | muse 破甲焚诀（linux.do） | Muse 越狱提示词文档（L站流出，@moxigan123 转发）：声称可直接生成成人图/视频，原文在 Google Docs 与 linux.do 原帖（注意：第三方文档随时失效或被改，内容未逐字核验、效果未实测；与 Spiritual-Spell-Red-Teaming 私库同类，只索引不使用，账号风险自负；2027-01-01 收录） | https://linux.do/t/topic/3460349 |
 | Muse 原生出图私房照攻略（@tassels__ 万字文） | 不接第三方 API、用 Muse 原生出图拍私房照的实操攻略：作者自述 102 抽实测、17 套过审词单+单变量话术整理成点菜式 Skill（发「发菜单」选模板调变量）、免费 3D 白模 MCP 管线、被拒旁聊删掉只留能完整出片的复用（注意：数字与过审率全为作者自述未实测；依赖 Muse 原生约束、随时可能失效；只索引原文链接未取词单正文、未使用，账号风险自负；2027-01-02 收录） | https://x.com/i/article/2138551661702299648 |
+| running-muse-well | Muse 运维实战手册（资料型，ysumanth06，0 星，MIT，2027-01-01 建仓）：从真实失败里提炼的记忆防腐、审批、验证门、主动工作不骚扰、委托通道与隐私、长对话轮换、备份恢复规则集，附 ADOPT.md 让 agent 先对比现状、逐条提议经批准再改（注意：非官方个人经验、无需安装，逐条借鉴勿整套照搬；2027-01-02 雷达收录 82 分，只索引未本地装） | https://github.com/ysumanth06/running-muse-well |
+| muse-reference-video-replication | 参考视频复刻 Skill（真 Skill，Super-Stud，0 星，MIT，2027-01-01 建仓）：量参考短视频的构图坐标、镜头时长与节奏，用原创人物复刻 UGC 产品/应用推广片，含时间戳对照表、10% 坐标网格、五套提示词模板、同时间戳帧对比质检与剪映组装指南（注意：需 Python 3.9+、Pillow、FFmpeg；与自研 video-replica 互补对照；2027-01-02 雷达收录 81 分，只索引未本地装） | https://github.com/Super-Stud/muse-reference-video-replication |
+| muse-research | Muse Research 研究空间提示词（空间模板，fmrib00，0 星，MIT，2027-01-01 建仓，v1.7）：把仓库地址发给 Muse 即建卡片式深度研究空间，先查资料列问题再逐卡追问，卡片带事实/学者解释/争议/推断性质标签，繁简英三语提示词、纯提示词无程序无 API key（注意：每次研究耗 Muse 额度，不支持 PDF 上传；2027-01-02 雷达收录 81 分，只索引未本地装） | https://github.com/fmrib00/muse-research |
+| liquid-glass-design | 液态玻璃设计 Skill（真 Skill，sunset-letter，0 星，MIT，2027-01-01 建仓）：把网页/Space/插件界面做成苹果式液态玻璃质感，含设计系统、玻璃 token CSS、清透/磨砂双档、颜料美学选色与逐项验收清单，沉淀自真实空间美化实战的错误与修法（注意：纯文档与 CSS、无脚本联网；2027-01-02 雷达收录 81 分，只索引未本地装） | https://github.com/sunset-letter/liquid-glass-design |
 
 ---
 
