@@ -219,6 +219,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | MAGI-2 | 开源音视频生成基座模型（SandAI，833 星，MAGI 社区许可）：482B 参数约 27B 激活，T2V/I2V/R2V 一次生成带同步音频的视频，图/视频/音频多参考，16 步无 CFG，540p/720p、25/12.5fps，权重在 HF sand-ai/MAGI-2（注意：官方推理需 8 张约 240GB 显存 GPU、权重本体 965GB，80/141GB 卡装不下，本地玩不了；vLLM-Omni 有 FP8/NVFP4 量化+卸载路线称 80GB+ 可跑；商用看社区许可原文；2027-01-01 收录，只索引未下载） | https://github.com/SandAI-org/MAGI-2 |
 | MAGI-2-LowBit | MAGI-2 低比特压缩版+自研引擎（huangserva，21 星，非官方仅限非商用）：965GB 主模型混合低比特压到 2bit 135GB/1.5bit 约92GB/77+混合版约77GB，权重放内存边算边搬；作者实测 48GB 4090+128GB 内存 8 步出 5.2 秒片约 95 秒，77+ 版限显存 12GB（需 85GiB 可用内存）约 105 秒、读盘档（55GiB 内存+NVMe 轮读）约 125 秒（注意：12GB 是 48GB 卡上人为限额测的，原生 12GB 卡与 32GB 内存未测不支持；另需文本编码器与解码器约 18GB；商用须书面授权，抖音小游戏商用素材不能直接用；2027-01-01 收录，只索引未下载） | https://github.com/huangserva/MAGI-2-LowBit |
 | kling45-anime-director | 可灵 4.5 Preview 动漫导演 Skill（nuyoah，355 星，2027-01-01 起 MIT 可商用）：3–45 秒二维/2.5D 动漫提示词编译，七种交付写法（九段分镜/剧本故事流/一镜到底/JSON 等）、80% 放权 20% 精雕、首帧多格拼图参考法、MJ v9 配套首帧前缀，44 份导演参考+零依赖 Python 校验脚本（注意：只写提示词不代生成扣费；规则基于 2026-12 Preview 实测、正式版规格可能变；整包安装别只拷 SKILL.md；2027-01-02 收录，只索引未安装） | https://github.com/nuyoah-ai-works/kling45-anime-director |
+| Pixabay API | 免费素材 API（图片/视频/音乐/音效，600 万+ 素材）：注册拿免费 Key，发帖人称每分钟 100 次调用、支持高清/4K、按 Pixabay 授权条款可商用，接 Agent 按需找素材剪片（注意：官方文档页本次抓取被拦、限额与条款未独立核实，以 pixabay.com/api/docs 为准；商用前逐条看素材授权；2027-01-02 收录，只索引未注册） | https://pixabay.com/api/docs/ |
 
 ## 内容创作
 
