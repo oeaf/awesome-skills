@@ -225,6 +225,7 @@ Meta Muse（muse.ai）生态专区：把 Muse 逆向成 API 的网关、连接�
 | 绿豆 TTS（lvdou-tts） | 89KB 中文 TTS（di404，463 星，源码 MIT）：砍掉神经声码器、传统信号处理渲染声带气流+微型网络预测基频滤波，浏览器离线直接跑，在线试听 di404.github.io/lvdou-tts；100 句测试汉字错误率 2.82%、NISQA 4.32（注意：语音/拼音模型不在 MIT 范围、基于标贝语料暂限非商用——抖音小游戏商用别直接塞；输入是拼音、汉字转拼音靠芝麻 TTS 模型；2027-01-02 收录，只索引未下载） | https://github.com/di404/lvdou-tts |
 | MAGI-2-FITQ | MAGI-2 482B 混合精度量化版（IHaBiS，HF likes 32，MAGI Community License）：FITQ 2.0 敏感度分配量化把 ~960GB 压到 152.26GB（2.25bpw）/99.17GB（1.35bpw），NVMe 流式+RAM 缓存让小显存能跑，配 ComfyUI 工作流（IHaBiS02/ComfyUI-MAGI2-FITQ）（注意：作者实测 4090 上 720p 5.2 秒要 28–58 分钟、4GB 笔记本 640×368 要 28.8 分钟且每步读盘 91.7GB——能跑≠能用；主机 RAM 32–128GB 级；与 MAGI-2-LowBit 同类二选一；2027-01-02 收录，只索引未下载） | https://huggingface.co/IHaBiS/MAGI-2-FITQ |
 | giant-food-skill（+同作者 2 套剧情带货 Skill） | AI 巨物美食探险短视频 Skill（37800556-boop，23 星，MIT）：任意美食拆成巨物奇观世界，6 步结构+台词互动+极简多图资产（人物/空镜/餐具三件套 @图锁定）+吃播微距提示词，适配 Flow/可灵；同作者 product-story-skill（品牌暖新闻带货）、alien-story-skill（外星人科普带货）（注意：抖音流量分成/起号效果作者说法未核实；教程全文已存 oeaf/video-making-guides；2027-01-02 收录，只索引未安装） | https://github.com/37800556-boop/giant-food-skill |
+| h3-tela-Studio | MiniMax-H3 tela 推理引擎 Windows GUI（dsAI-Q 大圣Ai，318 星，MIT，v0.9.0）：出片/分镜/RefMod/放大/ControlNet/MCP，INT4 权重 11GB、6GB 显存起、KV 缓存第二次生成 28→10 秒（5070 Ti 作者实测）；v0.9.0 新增 MAGI-2 页（文生/图生/R2V，自动显存预算）（注意：帖称 8G 顺畅、2 分钟出 1 秒未核实，README 实测 MAGI-2 QTIP 2-bit 640×352 13 帧 6 步要 769 秒；整套模型约 73GB、Windows+CUDA only；2027-01-02 收录，只索引未下载） | https://github.com/dsAI-Q/h3-tela-Studio |
 
 ## 内容创作
 
